@@ -14,13 +14,15 @@ namespace OctaneToGbx
         public int X { get; set; }
         public int Y { get; set; }
         public int Z { get; set; }
-        public Block(string name, int rotation, int x, int y, int z)
+        public int Variant { get; set; }
+        public Block(string name, int rotation, int x, int y, int z, int var = 0)
         {
             Name = name;
             Rotation = rotation;
             X = x;
             Y = y;
             Z = z;
+            Variant = var;
         }
         public string DecodeName()
         {
