@@ -30,5 +30,11 @@ namespace OctaneToGbx
                 return "StadiumRoadMain";
             return Translator.staDict[Name];
         }
+        public int DecodeVariant()
+        {
+            if (Translator.staVariants.ContainsKey(Name))
+                return Translator.staVariants[Name];
+            return 0;
+        }
     }
 }

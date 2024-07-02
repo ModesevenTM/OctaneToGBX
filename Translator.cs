@@ -16,7 +16,7 @@ namespace OctaneToGbx
             {"archstartcomposite", ""},
             {"archstart", ""},
             {"archstartgroundmirror", ""},
-            {"base", ""},
+            {"base", "StadiumRoadMain"},
             {"bislopebumplongcomposite", ""},
             {"bislopebumpshortcomposite", ""},
             {"bislopediplongcomposite", ""},
@@ -95,13 +95,13 @@ namespace OctaneToGbx
             {"controlwallscreenstraight", ""},
             {"controlwallstraight", ""},
             {"controlwalltshaped", ""},
-            {"corner", "StadiumCircuitBorderCornerIn"},
+            {"corner", "StadiumRoadMain"},
             {"cornerout", "StadiumCircuitBorderCornerOut"},
             {"cpflat_base", ""},
             {"cpgrass", "StadiumGrassCheckpoint"},
             {"cp_base", ""},
-            {"cross", ""},
-            {"deadend", ""},
+            {"cross", "StadiumRoadMain"},
+            {"deadend", "StadiumRoadMain"},
             {"diagin", "StadiumCircuitBorderDiagIn"},
             {"diagout", "StadiumCircuitBorderDiagOut"},
             {"diagoutairleftbottom", ""},
@@ -191,7 +191,7 @@ namespace OctaneToGbx
             {"inflatabletshapedpillarairscreen", ""},
             {"inflatabletubepillar", ""},
             {"inflatabletvcomposite", ""},
-            {"loopend", "StadiumLoopLeft"},
+            {"loopend", "StadiumPlatformLoopEnd"},
             {"loopleft", "StadiumLoopLeft"},
             {"looploopcomposite", ""},
             {"looploopcompositemirror", ""},
@@ -200,7 +200,7 @@ namespace OctaneToGbx
             {"loopquarter5composite", ""},
             {"loopquarter5compositemirror", ""},
             {"loopright", "StadiumLoopRight"},
-            {"loopstart", "StadiumLoopRight"},
+            {"loopstart", "StadiumPlatformLoopStart"},
             {"looptunnel4composite", ""},
             {"looptunnel4compositemirror", ""},
             {"looptunnel8composite", ""},
@@ -364,7 +364,7 @@ namespace OctaneToGbx
             {"start", "StadiumRoadMainStartLine"},
             {"startleft", ""},
             {"startright", ""},
-            {"straight", ""},
+            {"straight", "StadiumRoadMain"},
             {"straightairbottom", ""},
             {"straightairleft", ""},
             {"straightairright", ""},
@@ -405,7 +405,7 @@ namespace OctaneToGbx
             {"trapleft", ""},
             {"trapright", ""},
             {"trapup", ""},
-            {"tshaped", ""},
+            {"tshaped", "StadiumRoadMain"},
             {"turbo", "StadiumRoadMainTurbo"},
             {"turbodown", "StadiumRoadMainTurboDown"},
             {"turboleft", "StadiumRoadMainTurboLeft"},
@@ -419,6 +419,16 @@ namespace OctaneToGbx
             {"zeppelin", "StadiumAirship"},
             {"zeppelintvc", ""},
             {"poolcross04", ""}
+        };
+
+        public static Dictionary<string, int> staVariants = new()
+        {
+            {"base", 0},
+            {"deadend", 1},
+            {"corner", 2},
+            {"straight", 3},
+            {"tshaped", 4},
+            {"cross", 5},
         };
     }
 }

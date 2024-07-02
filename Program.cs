@@ -23,7 +23,9 @@ foreach (var block in wiiMap.Blocks)
     {
         Name = block.DecodeName(),
         Direction = (Direction)((4 - block.Rotation) % 4),
-        Coord = new Int3(block.X, block.Y + 1, block.Z)
+        Coord = new Int3(block.X, block.Y + 1, block.Z),
+        Variant = (byte)block.DecodeVariant(),
+        IsGround = block.Y == 0 ? true : false,
     });
 }
 map.Save("C:\\Users\\ctrah\\Documents\\TrackMania\\Tracks\\Challenges\\Wii\\dled\\Stadium_B+++4.Challenge.Gbx", new()
