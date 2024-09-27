@@ -2,7 +2,11 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using System.Text.Json.Nodes;
 using System.Threading.Tasks;
+using System.Xml.Linq;
+using Newtonsoft.Json;
+using Newtonsoft.Json.Linq;
 
 namespace OctaneToGbx
 {
@@ -430,5 +434,19 @@ namespace OctaneToGbx
             {"tshaped", 4},
             {"cross", 5},
         };
+
+        public static void ToJSON()
+        {
+            var arr = new JArray();
+            foreach (var piece in staDict)
+            {
+                var el = new JObject { ["name"] = piece.Key, ["type"] = "block", ["gbxName"] = piece.Value };
+                if (staVariants.TryGetValue(piece.Key, out int value))
+                    el["variant"] = value;
+                arr.Add(el);
+            }
+            // save JSON to file
+            File.WriteAllText("C:\\Users\\ctrah\\Desktop\\PieceData.json", arr.ToString());
+        }
     }
 }

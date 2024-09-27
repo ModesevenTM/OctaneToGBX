@@ -8,11 +8,13 @@ using NLua;
 
 Gbx.LZO = new MiniLZO();
 
-var wiiMap = new Map("C:\\Users\\ctrah\\Desktop\\vfs\\Scenes\\sta\\easy\\3.lua");
+var wiiMap = new Map("C:\\Users\\ctrah\\Desktop\\f\\tm\\vfs\\Scenes\\sta\\easy\\3.lua");
 var map = Gbx.ParseNode<CGameCtnChallenge>("C:\\Users\\ctrah\\Documents\\TrackMania\\Tracks\\Challenges\\My Challenges\\template_sta.Challenge.Gbx");
 
+Translator.ToJSON();
+
 Lua lua = new();
-lua.DoFile("C:\\Users\\ctrah\\Desktop\\vfs\\Scripts\\PieceData\\sta\\PieceData.lua");
+lua.DoFile("C:\\Users\\ctrah\\Desktop\\f\\tm\\vfs\\Scripts\\PieceData\\sta\\PieceData.lua");
 var pieces = lua["PieceData"] as LuaTable;
 var pieceData = new Dictionary<string, Piece>();
 foreach (LuaTable piece in pieces.Values)
