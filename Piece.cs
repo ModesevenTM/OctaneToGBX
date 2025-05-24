@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace OctaneToGbx
 {
-    class Piece
+    public class Piece
     {
         public int Width { get; set; }
         public int Height { get; set; }
