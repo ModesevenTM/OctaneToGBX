@@ -6,17 +6,10 @@ using System.Threading.Tasks;
 
 namespace OctaneToGbx
 {
-    public class Piece
+    public class Piece(int width, int height, int depth)
     {
-        public int Width { get; set; }
-        public int Height { get; set; }
-        public int Depth { get; set; }
-
-        public Piece(int width, int height, int depth)
-        {
-            Width = width;
-            Height = height;
-            Depth = depth;
-        }
+        public int Width { get; set; } = width;
+        public int Height { get; set; } = height;
+        public int Depth { get; set; } = depth;
     }
 }

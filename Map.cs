@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using TmEssentials;
 
 namespace OctaneToGbx
 {
@@ -21,12 +22,12 @@ namespace OctaneToGbx
     {
         public EnviID Environment { get; set; }
         public int TimeOfDay { get; set; }
-        public double AuthorTime { get; set; }
+        public TimeInt32 AuthorTime { get; set; }
         public int LapCount { get; set; }
-        public List<Block> Blocks { get; set; } = new();
+        public List<Block> Blocks { get; set; } = [];
 
         public Map() { }
-        public Map(int environment, int timeOfDay, double authorTime, int lapCount)
+        public Map(int environment, int timeOfDay, TimeInt32 authorTime, int lapCount)
         {
             Environment = (EnviID)environment;
             TimeOfDay = timeOfDay;
@@ -37,25 +38,31 @@ namespace OctaneToGbx
         {
             Lua lua = new();
             lua.DoFile(path);
-            var track = lua["Track"] as LuaTable;
-            foreach (LuaTable test in track.Values)
+            var track = lua["Track"] as LuaTable ?? throw new Exception("Invalid map file.");
+            foreach (LuaTable entry in track.Values)
             {
-                switch(test[1])
+                switch(entry[1])
                 { 
                     case "Environment":
-                        Environment = (EnviID)Convert.ToInt32(test[2]);
+                        Environment = (EnviID)Convert.ToInt32(entry[2]);
                         break;
                     case "TimeOfDay":
-                        TimeOfDay = Convert.ToInt32(test[2]);
+                        TimeOfDay = Convert.ToInt32(entry[2]);
                         break;
                     case "AuthorTime":
-                        AuthorTime = Convert.ToDouble(test[2]);
+                        AuthorTime = new TimeInt32((int)(Convert.ToDouble(entry[2]) * 1000));
                         break;
                     case "LapCount":
-                        LapCount = Convert.ToInt32(test[2]);
+                        LapCount = Convert.ToInt32(entry[2]);
                         break;
                     default:
-                        Blocks.Add(new Block((string)test[1], Convert.ToInt32(test[2]), Convert.ToInt32(test[3]), Convert.ToInt32(test[4]), Convert.ToInt32(test[5])));
+                        Blocks.Add(new Block(
+                            (string)entry[1],           // name
+                            Convert.ToInt32(entry[2]),  // rotation
+                            Convert.ToInt32(entry[3]),  // x
+                            Convert.ToInt32(entry[4]),  // y
+                            Convert.ToInt32(entry[5]))  // z
+                        );
                         break;
                 }
             }
@@ -69,7 +76,7 @@ namespace OctaneToGbx
             Console.WriteLine($"Lap Count: {LapCount}");
             foreach (var block in Blocks)
             {
-                Console.WriteLine($"{block.Name}: {block.Rotation} {block.X} {block.Y} {block.Z}");
+                Console.WriteLine($"{block.Name}: Rot.: {block.Rotation}, X={block.X}, Y={block.Y}, Z={block.Z}");
             }
         }
     }

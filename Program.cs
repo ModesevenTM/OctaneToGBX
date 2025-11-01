@@ -25,12 +25,10 @@ var map = Gbx.ParseNode<CGameCtnChallenge>(@"C:\Users\ctrah\Documents\Trackmania
 //    Console.WriteLine($"{piece.Key} {piece.Value.Width} {piece.Value.Height} {piece.Value.Depth}");
 //}
 
-Console.Write(Translator.pieceData);
-
 var ghost = new WiiGhost(@"C:\Users\ctrah\Desktop\Piekło\vfs\ghosts\sta\practice\0");
 
 map.MapName = "Conversion Test";
-map.AuthorTime = new TimeInt32((int)(wiiMap.AuthorTime * 1000));
+map.AuthorTime = wiiMap.AuthorTime;
 map.GoldTime = ghost.GoldTime;
 map.SilverTime = ghost.SilverTime;
 map.BronzeTime = ghost.BronzeTime;

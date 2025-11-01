@@ -30,7 +30,7 @@ namespace OctaneToGbx
             var NativeName = DecodeName();
             if(NativeName == "")
             {
-                if(Name == "circuit1composite")
+                if (Name == "circuit1composite")
                 {
                     TMBlocks.Add(new CGameCtnBlock()
                     {
@@ -301,7 +301,7 @@ namespace OctaneToGbx
                         IsGround = Y == 0,
                     });
                 }
-                else if(Name == "archstartcomposite")  // Width = 7 on Wii, here it's 8
+                else if (Name == "archstartcomposite")  // Width = 7 on Wii, here it's 8
                 {
                     TMBlocks.Add(new CGameCtnBlock()
                     {
@@ -325,7 +325,7 @@ namespace OctaneToGbx
                     TMBlocks.Add(new CGameCtnBlock()
                     {
                         Name = "StadiumSculptArchRingEnd",
-                        Direction = (Direction)((4 - Rotation) % 4),
+                        Direction = (Direction)((6 - Rotation) % 4),
                         Coord = Translate(0, 0),
                         Variant = (byte)DecodeVariant(),
                         IsGround = Y == 0,
@@ -333,7 +333,7 @@ namespace OctaneToGbx
                     TMBlocks.Add(new CGameCtnBlock()
                     {
                         Name = "StadiumSculptArchRingEndMirror",
-                        Direction = (Direction)((4 - Rotation) % 4),
+                        Direction = (Direction)((6 - Rotation) % 4),
                         Coord = Translate(4, 0),
                         Variant = (byte)DecodeVariant(),
                         IsGround = Y == 0,
@@ -344,14 +344,23 @@ namespace OctaneToGbx
             }
             else
             {
+                Piece piece = Translator.pieceData[Name];
+                Direction Dir = (Direction)((4 - Rotation) % 4);
+                if (Name == "gtcurve3out") Dir = (Direction)((6 - Rotation) % 4);
+                else if (Name == "gtcurve2in" || Name == "circuitcornerin") Dir = (Direction)((7 - Rotation) % 4);
+                Int3 coord = new Int3(x, Y + 1, z);
+                if((int)Dir % 2 == 0)
+                    coord = new Int3(x - piece.Width + 1, Y + 1, z);
+                else
+                    coord = new Int3(x - piece.Depth + 1, Y + 1, z);
                 TMBlocks.Add(new CGameCtnBlock()
-                {
-                    Name = DecodeName(),
-                    Direction = (Direction)((4 - Rotation) % 4),
-                    Coord = new Int3(x, Y + 1, z),
-                    Variant = (byte)DecodeVariant(),
-                    IsGround = Y == 0,
-                });
+                    {
+                        Name = DecodeName(),
+                        Direction = Dir,
+                        Coord = coord,
+                        Variant = (byte)DecodeVariant(),
+                        IsGround = Y == 0,
+                    });
             }
         }
         public string DecodeName()
@@ -360,8 +369,8 @@ namespace OctaneToGbx
         }
         public int DecodeVariant()
         {
-            if (Translator.staVariants.ContainsKey(Name))
-                return Translator.staVariants[Name];
+            if (Translator.staVariants.TryGetValue(Name, out int value))
+                return value;
             return 0;
         }
 
@@ -376,14 +385,23 @@ namespace OctaneToGbx
                 width = 8;
             }
 
-            if(Rotation == 0)
-                return new Int3(X + offX, Y + 1, Z + offZ);
-            else if(Rotation == 2)
-                return new Int3(X + width - 1 - offX, Y + 1, Z + depth - 1 - offZ);
+            //if(Rotation == 0)
+            //    return new Int3(X - piece.Width + 1 + offX, Y + 1, Z + offZ);
+            //else if (Rotation == 2)
+            //    return new Int3(X - offX, Y + 1, Z + depth - 1 - offZ);
+            //else if (Rotation == 1)
+            //    return new Int3(X - depth + 1 + offZ, Y + 1, Z - piece.Width + 1 + offX);
+            //else
+            //    return new Int3(X + offZ, Y + 1, Z + offX);
+            if (Rotation == 0)
+                return new Int3(X - piece.Width + 1 + offX, Y + 1, Z + offZ);
+            else if (Rotation == 2)
+                return new Int3(X - offX, Y + 1, Z + depth - 1 - offZ);
             else if (Rotation == 1)
                 return new Int3(X - depth + 1 + offZ, Y + 1, Z + offX);
             else
-                return new Int3(X + offZ, Y + 1, Z - width + 1 + offX);
+                return new Int3(X + offZ, Y + 1, Z - piece.Width + 1 + offX);
+            //return new Int3(X - piece.Width + 1 + offX, Y + 1, Z + offZ);
         }
     }
 }

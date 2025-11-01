@@ -22,48 +22,24 @@ namespace OctaneToGbx
 
         public WiiGhost(string loc)
         {
-            GoldTime = new TimeInt32(0);
-            SilverTime = new TimeInt32(0);
-            BronzeTime = new TimeInt32(0);
-            string goldPath = loc + "\\gold.bin";
-            string silverPath = loc + "\\silver.bin";
-            string bronzePath = loc + "\\bronze.bin";
-            if (File.Exists(goldPath))
+            GoldTime = ParseTimeFromGhost(loc + @"\gold.bin");
+            SilverTime = ParseTimeFromGhost(loc + @"\silver.bin");
+            BronzeTime = ParseTimeFromGhost(loc + @"\bronze.bin");
+        }
+
+        static private TimeInt32 ParseTimeFromGhost(string loc)
+        {
+            if(!File.Exists(loc))
             {
-                using (FileStream fs = File.OpenRead(goldPath))
-                {
-                    fs.Seek(0x0c, SeekOrigin.Begin);
-                    byte[] buffer = new byte[4];
-                    fs.Read(buffer, 0, 4);
-                    buffer = buffer.Reverse().ToArray();
-                    double time = BitConverter.ToSingle(buffer, 0);
-                    GoldTime = new TimeInt32((int)(time * 1000));
-                }
+                return new TimeInt32(0);
             }
-            if (File.Exists(silverPath))
-            {
-                using (FileStream fs = File.OpenRead(silverPath))
-                {
-                    fs.Seek(0x0c, SeekOrigin.Begin);
-                    byte[] buffer = new byte[4];
-                    fs.Read(buffer, 0, 4);
-                    buffer = buffer.Reverse().ToArray();
-                    double time = BitConverter.ToSingle(buffer, 0);
-                    SilverTime = new TimeInt32((int)(time * 1000));
-                }
-            }
-            if (File.Exists(bronzePath))
-            {
-                using (FileStream fs = File.OpenRead(bronzePath))
-                {
-                    fs.Seek(0x0c, SeekOrigin.Begin);
-                    byte[] buffer = new byte[4];
-                    fs.Read(buffer, 0, 4);
-                    buffer = buffer.Reverse().ToArray();
-                    double time = BitConverter.ToSingle(buffer, 0);
-                    BronzeTime = new TimeInt32((int)(time * 1000));
-                }
-            }
+            using FileStream fs = File.OpenRead(loc);
+            fs.Seek(0x0c, SeekOrigin.Begin);
+            byte[] buffer = new byte[4];
+            fs.Read(buffer, 0, 4);
+            buffer = [.. buffer.Reverse()];
+            double time = BitConverter.ToSingle(buffer, 0);
+            return new TimeInt32((int)(time * 1000));
         }
     }
 }
