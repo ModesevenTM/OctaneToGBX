@@ -283,7 +283,7 @@ namespace OctaneToGbx
                     {
                         Name = "StadiumSculptArchRingStart",
                         Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(0, 0, 4, 6),
+                        Coord = Translate(-1, 0, 4, 6),
                         Variant = (byte)DecodeVariant(),
                         IsGround = Y == 0,
                     });
@@ -291,7 +291,7 @@ namespace OctaneToGbx
                     {
                         Name = "StadiumSculptArchRingStartMirror",
                         Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(4, 0, 4, 6),
+                        Coord = Translate(3, 0, 4, 6),
                         Variant = (byte)DecodeVariant(),
                         IsGround = Y == 0,
                     });
@@ -302,7 +302,7 @@ namespace OctaneToGbx
                     {
                         Name = "StadiumSculptArchRingEnd",
                         Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(0, 0, 4, 6),
+                        Coord = Translate(-1, 0, 4, 6),
                         Variant = (byte)DecodeVariant(),
                         IsGround = Y == 0,
                     });
@@ -310,7 +310,7 @@ namespace OctaneToGbx
                     {
                         Name = "StadiumSculptArchRingEndMirror",
                         Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(4, 0, 4, 6),
+                        Coord = Translate(3, 0, 4, 6),
                         Variant = (byte)DecodeVariant(),
                         IsGround = Y == 0,
                     });
@@ -353,9 +353,9 @@ namespace OctaneToGbx
                 else if (Name == "gtcurve2in" || Name == "circuitcornerin" || Name == "gtcurve3in") Dir = (Direction)((7 - Rotation) % 4);
                 Int3 coord;
                 if((int)Dir % 2 == 0)
-                    coord = new Int3(x - piece.Width + 1, Y + 1, z);
+                    coord = new Int3(x - piece.Width, Y + 1, z - 1);
                 else
-                    coord = new Int3(x - piece.Depth + 1, Y + 1, z);
+                    coord = new Int3(x - piece.Depth, Y + 1, z - 1);
                 TMBlocks.Add(new CGameCtnBlock()
                     {
                         Name = DecodeName(),
@@ -389,13 +389,13 @@ namespace OctaneToGbx
             }
 
             if (Rotation == 0)
-                return new Int3(X - width + 1 + offX, Y + 1, Z + offZ);
+                return new Int3(X - width + 1 + offX - 1, Y + 1, Z + offZ - 1);
             else if (Rotation == 2)
-                return new Int3(X - offX - w + 1, Y + 1, Z + piece.Depth - 1 - offZ - d + 1);
+                return new Int3(X - offX - w + 1 - 1, Y + 1, Z + piece.Depth - 1 - offZ - d + 1 - 1);
             else if (Rotation == 1)
-                return new Int3(X + piece.Depth - 1 - offZ, Y + 1, Z + width - 1 - offX);
+                return new Int3(X + piece.Depth - 1 - offZ - 1, Y + 1, Z + width - 1 - offX - 1);
             else
-                return new Int3(X - piece.Depth + 1 + offZ, Y + 1, Z + offX);
+                return new Int3(X - piece.Depth + 1 + offZ - 1, Y + 1, Z + offX - 1);
         }
     }
 }
