@@ -27,7 +27,7 @@ var map = Gbx.ParseNode<CGameCtnChallenge>(@"C:\Users\ctrah\Documents\Trackmania
 
 var ghost = new WiiGhost(@"C:\Users\ctrah\Desktop\Piekło\vfs\ghosts\sta\practice\0");
 
-map.MapName = "Conversion Test";
+map.MapName = "TMWii StadiumA1 (conversion)";
 map.AuthorTime = wiiMap.AuthorTime;
 map.GoldTime = ghost.GoldTime;
 map.SilverTime = ghost.SilverTime;
