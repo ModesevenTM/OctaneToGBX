@@ -283,7 +283,7 @@ namespace OctaneToGbx
                     {
                         Name = "StadiumSculptArchRingStart",
                         Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(-1, 0, 4, 6),
+                        Coord = Translate(0, 0, 4, 6),
                         Variant = (byte)DecodeVariant(),
                         IsGround = Y == 0,
                     });
@@ -291,7 +291,7 @@ namespace OctaneToGbx
                     {
                         Name = "StadiumSculptArchRingStartMirror",
                         Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(3, 0, 4, 6),
+                        Coord = Translate(4, 0, 4, 6),
                         Variant = (byte)DecodeVariant(),
                         IsGround = Y == 0,
                     });
@@ -342,6 +342,57 @@ namespace OctaneToGbx
                         IsGround = Y == 0,
                     });
                 }
+                else if (Name == "slopesmallcornerrightcomposite")
+                {
+                    TMBlocks.Add(new CGameCtnBlock()
+                    {
+                        Name = "StadiumCircuitBorderSlopeStraightLeft",
+                        Direction = (Direction)((7 - Rotation) % 4),
+                        Coord = Translate3D(0, 0, 0),
+                        Variant = (byte)DecodeVariant(),
+                        IsGround = Y == 0,
+                    });
+                    TMBlocks.Add(new CGameCtnBlock()
+                    {
+                        Name = "StadiumCircuitSlopeStraight",
+                        Direction = (Direction)((7 - Rotation) % 4),
+                        Coord = Translate3D(0, 0, 1),
+                        Variant = (byte)DecodeVariant(),
+                        IsGround = Y == 0,
+                    });
+                    TMBlocks.Add(new CGameCtnBlock()
+                    {
+                        Name = "StadiumCircuitBorderSlopeCornerInRightBottom",
+                        Direction = (Direction)((7 - Rotation) % 4),
+                        Coord = Translate3D(0, 0, 2),
+                        Variant = (byte)DecodeVariant(),
+                        IsGround = Y == 0,
+                    });
+                    TMBlocks.Add(new CGameCtnBlock()
+                    {
+                        Name = "StadiumCircuitBorderSlopeGTCurve2OutLeftTop",
+                        Direction = (Direction)((7 - Rotation) % 4),
+                        Coord = Translate3D(1, 2, 0, 2, 2),
+                        Variant = (byte)DecodeVariant(),
+                        IsGround = Y == 0,
+                    });
+                    TMBlocks.Add(new CGameCtnBlock()
+                    {
+                        Name = "StadiumCircuitSlopeStraight",
+                        Direction = (Direction)((7 - Rotation) % 4),
+                        Coord = Translate3D(1, 2, 2),
+                        Variant = (byte)DecodeVariant(),
+                        IsGround = Y == 0,
+                    });
+                    TMBlocks.Add(new CGameCtnBlock()
+                    {
+                        Name = "StadiumCircuitBorderSlopeStraightTop",
+                        Direction = (Direction)((7 - Rotation) % 4),
+                        Coord = Translate3D(2, 4, 2),
+                        Variant = (byte)DecodeVariant(),
+                        IsGround = Y == 0,
+                    });
+                }
                 else
                     Console.WriteLine($"Block {Name} not found in dictionary");
             }
@@ -349,8 +400,8 @@ namespace OctaneToGbx
             {
                 Piece piece = Translator.pieceData[Name];
                 Direction Dir = (Direction)((4 - Rotation) % 4);
-                if (Name == "gtcurve3out") Dir = (Direction)((6 - Rotation) % 4);
-                else if (Name == "gtcurve2in" || Name == "circuitcornerin" || Name == "gtcurve3in") Dir = (Direction)((7 - Rotation) % 4);
+                if (Name == "gtcurve3out" || Name == "slopegtcurve2outrighttop") Dir = (Direction)((6 - Rotation) % 4);
+                else if (Name == "gtcurve2in" || Name == "circuitcornerin" || Name == "gtcurve3in" || Name == "slopegtcurve2outlefttop") Dir = (Direction)((7 - Rotation) % 4);
                 Int3 coord;
                 if((int)Dir % 2 == 0)
                     coord = new Int3(x - piece.Width, Y + 1, z - 1);
@@ -393,9 +444,23 @@ namespace OctaneToGbx
             else if (Rotation == 2)
                 return new Int3(X - offX - w + 1 - 1, Y + 1, Z + piece.Depth - 1 - offZ - d + 1 - 1);
             else if (Rotation == 1)
-                return new Int3(X + piece.Depth - 1 - offZ - 1, Y + 1, Z + width - 1 - offX - 1);
+                return new Int3(X + depth - 1 - offZ - 1, Y + 1, Z - width + 1 + offX - 1);
             else
-                return new Int3(X - piece.Depth + 1 + offZ - 1, Y + 1, Z + offX - 1);
+                return new Int3(X - offZ - d + 1 - 1, Y + 1, Z - offX - w + 1 - 1);
+        }
+
+        public Int3 Translate3D(int offX, int offY, int offZ, int w = 1, int d = 1)
+        {
+            Piece piece = Translator.pieceData[Name];
+
+            if (Rotation == 0)
+                return new Int3(X - piece.Width + 1 + offX - 1, Y + offY + 1, Z + offZ - 1);
+            else if (Rotation == 2)
+                return new Int3(X - offX - w + 1 - 1, Y + offY + 1, Z + piece.Depth - 1 - offZ - d + 1 - 1);
+            else if (Rotation == 1)
+                return new Int3(X + piece.Depth - 1 - offZ - 1, Y + offY + 1, Z - piece.Width + 1 + offX - 1);
+            else
+                return new Int3(X - offZ - d + 1 - 1, Y + offY + 1, Z + offX - 1);
         }
     }
 }

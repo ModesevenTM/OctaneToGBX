@@ -17,30 +17,42 @@ foreach (LuaTable piece in pieces.Values)
     Console.WriteLine($"{piece["Name"]} {piece["Width"]} {piece["Height"]} {piece["Depth"]}");
 }
 
-var wiiMap = new Map(@"C:\Users\ctrah\Desktop\Piekło\vfs\Scenes\sta\practice\0.lua");
-var map = Gbx.ParseNode<CGameCtnChallenge>(@"C:\Users\ctrah\Documents\Trackmania\Tracks\Challenges\My Challenges\template_sta.Challenge.Gbx");
-
-//foreach(var piece in pieceData)
-//{
-//    Console.WriteLine($"{piece.Key} {piece.Value.Width} {piece.Value.Height} {piece.Value.Depth}");
-//}
-
-var ghost = new WiiGhost(@"C:\Users\ctrah\Desktop\Piekło\vfs\ghosts\sta\practice\0");
-
-map.MapName = "TMWii StadiumA1 (conversion)";
-map.AuthorTime = wiiMap.AuthorTime;
-map.GoldTime = ghost.GoldTime;
-map.SilverTime = ghost.SilverTime;
-map.BronzeTime = ghost.BronzeTime;
-foreach (var block in wiiMap.Blocks)
+string[] levels = ["practice", "easy", "medium", "hard", "extreme", "bonus"];
+foreach (string level in levels)
 {
-    if(!block.Name.StartsWith("pooledge"))
+    for (int i = 0; i < 5; i++)
     {
-        foreach (var tmBlock in block.TMBlocks)
-            map.PlaceBlock(tmBlock);
+        if (level == "extreme" && i > 0)
+            continue;
+
+        Console.WriteLine("TMWii Stadium" + Convert.ToChar(Array.IndexOf(levels, level) + 0x41) + (i + 1));
+
+        var wiiMap = new Map(@"C:\Users\ctrah\Desktop\Piekło\vfs\Scenes\sta\" + level + @"\" + i + ".lua");
+        var map = Gbx.ParseNode<CGameCtnChallenge>(@"C:\Users\ctrah\Documents\Trackmania\Tracks\Challenges\My Challenges\template_sta.Challenge.Gbx");
+
+        //foreach (var piece in pieceData)
+        //{
+        //    Console.WriteLine($"{piece.Key} {piece.Value.Width} {piece.Value.Height} {piece.Value.Depth}");
+        //}
+
+        var ghost = new WiiGhost(@"C:\Users\ctrah\Desktop\Piekło\vfs\ghosts\sta\" + level + @"\" + i);
+
+        map.MapName = "TMWii Stadium" + Convert.ToChar(Array.IndexOf(levels, level) + 0x41) + (i + 1) + " (conversion)";
+        map.AuthorTime = wiiMap.AuthorTime;
+        map.GoldTime = ghost.GoldTime;
+        map.SilverTime = ghost.SilverTime;
+        map.BronzeTime = ghost.BronzeTime;
+        foreach (var block in wiiMap.Blocks)
+        {
+            if (!block.Name.StartsWith("pooledge"))
+            {
+                foreach (var tmBlock in block.TMBlocks)
+                    map.PlaceBlock(tmBlock);
+            }
+        }
+        map.Save($@"C:\Users\ctrah\Documents\TrackMania\Tracks\Challenges\My Challenges\Stadium{Convert.ToChar(Array.IndexOf(levels, level) + 0x41)}{i + 1} Wii.Challenge.Gbx", new()
+        {
+            PackDescVersion = 2
+        });
     }
 }
-map.Save("C:\\Users\\ctrah\\Documents\\TrackMania\\Tracks\\Challenges\\My Challenges\\StadiumA1 Wii.Challenge.Gbx", new()
-{
-    PackDescVersion = 2
-});

@@ -52,6 +52,8 @@ namespace OctaneToGbx
                     case "AuthorTime":
                         AuthorTime = new TimeInt32((int)(Convert.ToDouble(entry[2]) * 1000));
                         break;
+                    case "AuthorName":
+                        break;
                     case "LapCount":
                         LapCount = Convert.ToInt32(entry[2]);
                         break;
