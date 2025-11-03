@@ -2,6 +2,7 @@
 using GBX.NET.Engines.Game;
 using System;
 using System.Collections.Generic;
+using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -27,438 +28,83 @@ namespace OctaneToGbx
             Z = z;
             Variant = var;
 
-            var NativeName = DecodeName();
-            if(NativeName == "")
+            var Token = Translator.wiiPieceData[Name];
+            if (Token["type"]!.ToString()! == "block")
             {
-                if (Name == "circuit1composite")
+                if (Token["gbxName"]!.ToString()! != "")
                 {
+                    Piece piece = Translator.pieceData[Name];
+                    Direction Dir = (Direction)((4 - Rotation) % 4);
+                    if (Token["rotationOffset"] != null)
+                    {
+                        Dir = (Direction)(((int)Dir + Convert.ToInt32(Token["rotationOffset"])) % 4);
+                    }
+
+                    Int3 coord;
+                    if ((int)Dir % 2 == 0)
+                        coord = new Int3(x - piece.Width, Y + 1, z - 1);
+                    else
+                        coord = new Int3(x - piece.Depth, Y + 1, z - 1);
+
                     TMBlocks.Add(new CGameCtnBlock()
                     {
-                        Name = "StadiumCircuitBorderStraight",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(0, 0),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBase",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(0, 1),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBase",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(0, 2),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderStraight",
-                        Direction = (Direction)((6 - Rotation) % 4),
-                        Coord = Translate(0, 3),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                }
-                else if (Name == "circuitturbocomposite")
-                {
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderStraight",
-                        Direction = (Direction)((5 - Rotation) % 4),
-                        Coord = Translate(0, 0),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitTurbo",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(1, 0),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitTurbo",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(2, 0),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderStraight",
-                        Direction = (Direction)((7 - Rotation) % 4),
-                        Coord = Translate(3, 0),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                }
-                else if (Name == "circuitslopestartcomposite")
-                {
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderSlopeStartLeft",
-                        Direction = (Direction)((3 - Rotation) % 4),
-                        Coord = Translate(0, 0),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitSlopeStart",
-                        Direction = (Direction)((3 - Rotation) % 4),
-                        Coord = Translate(0, 1),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitSlopeStart",
-                        Direction = (Direction)((3 - Rotation) % 4),
-                        Coord = Translate(0, 2),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderSlopeStartRight",
-                        Direction = (Direction)((3 - Rotation) % 4),
-                        Coord = Translate(0, 3),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                }
-                else if (Name == "circuitslopeendcomposite")
-                {
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderSlopeEndLeft",
-                        Direction = (Direction)((3 - Rotation) % 4),
-                        Coord = Translate(0, 0),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitSlopeEnd",
-                        Direction = (Direction)((3 - Rotation) % 4),
-                        Coord = Translate(0, 1),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitSlopeEnd",
-                        Direction = (Direction)((3 - Rotation) % 4),
-                        Coord = Translate(0, 2),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderSlopeEndRight",
-                        Direction = (Direction)((3 - Rotation) % 4),
-                        Coord = Translate(0, 3),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                }
-                else if (Name == "circuitcornercomposite")
-                {
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderStraight",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(0, 0),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBase",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(0, 1),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBase",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(0, 2),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderCornerIn",
-                        Direction = (Direction)((7 - Rotation) % 4),
-                        Coord = Translate(0, 3),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderStraight",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(1, 0),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBase",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(1, 1),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBase",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(1, 2),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBase",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(1, 3),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderGTCurve2Out",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(2, 0, 2, 2),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBase",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(2, 2),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBase",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(2, 3),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderStraight",
-                        Direction = (Direction)((5 - Rotation) % 4),
-                        Coord = Translate(3, 2),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderStraight",
-                        Direction = (Direction)((5 - Rotation) % 4),
-                        Coord = Translate(3, 3),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                }
-                else if (Name == "archstartcomposite")  // Width = 7 on Wii, here it's 8
-                {
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumSculptArchRingStart",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(0, 0, 4, 6),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumSculptArchRingStartMirror",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(4, 0, 4, 6),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                }
-                else if (Name == "archendcomposite")  // Width = 7 on Wii, here it's 8
-                {
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumSculptArchRingEnd",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(-1, 0, 4, 6),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumSculptArchRingEndMirror",
-                        Direction = (Direction)((4 - Rotation) % 4),
-                        Coord = Translate(3, 0, 4, 6),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                }
-                else if (Name == "circuitsmallslopestartcomposite")
-                {
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderSlopeStartLeft",
-                        Direction = (Direction)((3 - Rotation) % 4),
-                        Coord = Translate(0, 0),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitSlopeStart",
-                        Direction = (Direction)((3 - Rotation) % 4),
-                        Coord = Translate(0, 1),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderSlopeStartRight",
-                        Direction = (Direction)((3 - Rotation) % 4),
-                        Coord = Translate(0, 2),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                }
-                else if (Name == "slopesmallcornerrightcomposite")
-                {
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderSlopeStraightLeft",
-                        Direction = (Direction)((7 - Rotation) % 4),
-                        Coord = Translate3D(0, 0, 0),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitSlopeStraight",
-                        Direction = (Direction)((7 - Rotation) % 4),
-                        Coord = Translate3D(0, 0, 1),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderSlopeCornerInRightBottom",
-                        Direction = (Direction)((7 - Rotation) % 4),
-                        Coord = Translate3D(0, 0, 2),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderSlopeGTCurve2OutLeftTop",
-                        Direction = (Direction)((7 - Rotation) % 4),
-                        Coord = Translate3D(1, 2, 0, 2, 2),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitSlopeStraight",
-                        Direction = (Direction)((7 - Rotation) % 4),
-                        Coord = Translate3D(1, 2, 2),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                    TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = "StadiumCircuitBorderSlopeStraightTop",
-                        Direction = (Direction)((7 - Rotation) % 4),
-                        Coord = Translate3D(2, 4, 2),
-                        Variant = (byte)DecodeVariant(),
-                        IsGround = Y == 0,
-                    });
-                }
-                else
-                    Console.WriteLine($"Block {Name} not found in dictionary");
-            }
-            else
-            {
-                Piece piece = Translator.pieceData[Name];
-                Direction Dir = (Direction)((4 - Rotation) % 4);
-                if (Name == "gtcurve3out" || Name == "slopegtcurve2outrighttop") Dir = (Direction)((6 - Rotation) % 4);
-                else if (Name == "gtcurve2in" || Name == "circuitcornerin" || Name == "gtcurve3in" || Name == "slopegtcurve2outlefttop") Dir = (Direction)((7 - Rotation) % 4);
-                Int3 coord;
-                if((int)Dir % 2 == 0)
-                    coord = new Int3(x - piece.Width, Y + 1, z - 1);
-                else
-                    coord = new Int3(x - piece.Depth, Y + 1, z - 1);
-                TMBlocks.Add(new CGameCtnBlock()
-                    {
-                        Name = DecodeName(),
+                        Name = Token["gbxName"]!.ToString()!,
                         Direction = Dir,
                         Coord = coord,
-                        Variant = (byte)DecodeVariant(),
+                        Variant = (byte)(Token["variant"] != null ? Convert.ToInt32(Token["variant"]) : 0),
                         IsGround = Y == 0,
                     });
+                }
+                else
+                {
+                    Console.WriteLine($"Block {Name} not implemented");
+                }
+            } else if(Token["type"]!.ToString()! == "composite")
+            {
+                foreach(var block in Token["blocks"]!)
+                {
+                    Direction Dir = (Direction)((4 - Rotation) % 4);
+                    if (block["rotationOffset"] != null)
+                    {
+                        Dir = (Direction)(((int)Dir + Convert.ToInt32(block["rotationOffset"])) % 4);
+                    }
+
+                    int[] coordOffset = block["coordOffset"]!.ToObject<int[]>()!;
+                    int w = 1, d = 1;
+                    if(block["width"] != null)
+                        w = Convert.ToInt32(block["width"]);
+                    if (block["depth"] != null)
+                        d = Convert.ToInt32(block["depth"]);
+
+                    TMBlocks.Add(new CGameCtnBlock()
+                    {
+                        Name = block["gbxName"]!.ToString()!,
+                        Direction = Dir,
+                        Coord = Translate(coordOffset[0], coordOffset[1], coordOffset[2], w, d),
+                        Variant = (byte)(block["variant"] != null ? Convert.ToInt32(block["variant"]) : 0),
+                        IsGround = Y == 0,
+                    });
+                }
             }
         }
-        public string DecodeName()
-        {
-            return Translator.staDict[Name];
-        }
-        public int DecodeVariant()
-        {
-            if (Translator.staVariants.TryGetValue(Name, out int value))
-                return value;
-            return 0;
-        }
 
-        public Int3 Translate(int offX, int offZ, int w = 1, int d = 1)
+        public Int3 Translate(int offX, int offY, int offZ, int w = 1, int d = 1)
         {
             Piece piece = Translator.pieceData[Name];
             var width = piece.Width;
             var depth = piece.Depth;
 
-            if(Name == "archstartcomposite" || Name == "archendcomposite")
+            if (Name == "archstartcomposite" || Name == "archendcomposite")
             {
                 width = 8;
             }
 
             if (Rotation == 0)
-                return new Int3(X - width + 1 + offX - 1, Y + 1, Z + offZ - 1);
+                return new Int3(X - width + 1 + offX - 1, Y + offY + 1, Z + offZ - 1);
             else if (Rotation == 2)
-                return new Int3(X - offX - w + 1 - 1, Y + 1, Z + piece.Depth - 1 - offZ - d + 1 - 1);
+                return new Int3(X - offX - w + 1 - 1, Y + offY + 1, Z + depth - 1 - offZ - d + 1 - 1);
             else if (Rotation == 1)
-                return new Int3(X + depth - 1 - offZ - 1, Y + 1, Z + offX - 1);
-            else
-                return new Int3(X - offZ - d + 1 - 1, Y + 1, Z - offX - w + 1 - 1);
-        }
-
-        public Int3 Translate3D(int offX, int offY, int offZ, int w = 1, int d = 1)
-        {
-            Piece piece = Translator.pieceData[Name];
-
-            if (Rotation == 0)
-                return new Int3(X - piece.Width + 1 + offX - 1, Y + offY + 1, Z + offZ - 1);
-            else if (Rotation == 2)
-                return new Int3(X - offX - w + 1 - 1, Y + offY + 1, Z + piece.Depth - 1 - offZ - d + 1 - 1);
-            else if (Rotation == 1)
-                return new Int3(X + piece.Depth - 1 - offZ - 1, Y + offY + 1, Z + offX - 1);
+                return new Int3(X + depth - 1 - offZ - 1, Y + offY + 1, Z + offX - 1);
             else
                 return new Int3(X - offZ - d + 1 - 1, Y + offY + 1, Z + offX - 1);
         }

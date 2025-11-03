@@ -1,0 +1,2311 @@
+[
+  {
+    "name": "archendcomposite",
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumSculptArchRingEnd",
+        "coordOffset": [-1, 0, 0],
+        "width": 4,
+        "depth": 6
+      },
+      {
+        "gbxName": "StadiumSculptArchRingEndMirror",
+        "coordOffset": [3, 0, 0],
+        "width": 4,
+        "depth": 6
+      }
+    ]
+  },
+  {
+    "name": "archend",
+    "type": "block",
+    "gbxName": "StadiumSculptArchRingEnd"
+  },
+  {
+    "name": "archendgroundmirror",
+    "type": "block",
+    "gbxName": "StadiumSculptArchRingEndMirror"
+  },
+  {
+    "name": "archstartcomposite",
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumSculptArchRingStart",
+        "coordOffset": [0, 0, 0],
+        "width": 4,
+        "depth": 6
+      },
+      {
+        "gbxName": "StadiumSculptArchRingStartMirror",
+        "coordOffset": [4, 0, 0],
+        "width": 4,
+        "depth": 6
+      }
+    ]
+  },
+  {
+    "name": "archstart",
+    "type": "block",
+    "gbxName": "StadiumSculptArchRingStart"
+  },
+  {
+    "name": "archstartgroundmirror",
+    "type": "block",
+    "gbxName": "StadiumSculptArchRingStartMirror"
+  },
+  {
+    "name": "base",
+    "type": "block",
+    "gbxName": "StadiumRoadMain",
+    "variant": 0
+  },
+  {
+    "name": "bislopebumplongcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislopebumpshortcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislopediplongcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislopedipshortcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislopedipslopecomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislopeend",
+    "type": "block",
+    "gbxName": "StadiumRoadMainBiSlopeEnd"
+  },
+  {
+    "name": "bislopestart",
+    "type": "block",
+    "gbxName": "StadiumRoadMainBiSlopeStart"
+  },
+  {
+    "name": "bridgepillar",
+    "type": "block",
+    "gbxName": "StadiumSculptBridgePillar"
+  },
+  {
+    "name": "bridgeslope",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bridgeslopeend",
+    "type": "block",
+    "gbxName": "StadiumSculptBridgeSlopeEnd"
+  },
+  {
+    "name": "bridgeslopeendmirror",
+    "type": "block",
+    "gbxName": "StadiumSculptBridgeSlopeEndMirror"
+  },
+  {
+    "name": "bridgeslopestart1",
+    "type": "block",
+    "gbxName": "StadiumSculptBridgeSlopeStart"
+  },
+  {
+    "name": "bridgeslopestart2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bridgeslopestartmirror1",
+    "type": "block",
+    "gbxName": "StadiumSculptBridgeSlopeStartMirror"
+  },
+  {
+    "name": "bridgeslopestartmirror2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bridgestraight",
+    "type": "block",
+    "gbxName": "StadiumSculptBridgeStraight"
+  },
+  {
+    "name": "bridgestraightsmall",
+    "type": "block",
+    "gbxName": "StadiumSculptBridgeStraightSmall"
+  },
+  {
+    "name": "bridgesuspendslope",
+    "type": "block",
+    "gbxName": "StadiumSculptBridgeSuspendSlope2"
+  },
+  {
+    "name": "bridgesuspendslope2mirror",
+    "type": "block",
+    "gbxName": "StadiumSculptBridgeSuspendSlope2Mirror"
+  },
+  {
+    "name": "bridgesuspendslopeend",
+    "type": "block",
+    "gbxName": "StadiumSculptBridgeSuspendSlopeEnd"
+  },
+  {
+    "name": "bridgesuspendslopeendmirror",
+    "type": "block",
+    "gbxName": "StadiumSculptBridgeSuspendSlopeEndMirror"
+  },
+  {
+    "name": "bump1",
+    "type": "block",
+    "gbxName": "StadiumBump1"
+  },
+  {
+    "name": "bump1slope",
+    "type": "block",
+    "gbxName": "StadiumBump1Slope"
+  },
+  {
+    "name": "bump1tilt",
+    "type": "block",
+    "gbxName": "StadiumBump1Tilt"
+  },
+  {
+    "name": "checkpoint",
+    "type": "block",
+    "gbxName": "StadiumRoadMainCheckpoint"
+  },
+  {
+    "name": "checkpointdown",
+    "type": "block",
+    "gbxName": "StadiumRoadMainCheckpointDown"
+  },
+  {
+    "name": "checkpointleft",
+    "type": "block",
+    "gbxName": "StadiumRoadMainCheckpointLeft"
+  },
+  {
+    "name": "checkpointright",
+    "type": "block",
+    "gbxName": "StadiumRoadMainCheckpointRight"
+  },
+  {
+    "name": "checkpointup",
+    "type": "block",
+    "gbxName": "StadiumRoadMainCheckpointUp"
+  },
+  {
+    "name": "circuit1composite",
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumCircuitBorderStraight",
+        "coordOffset": [0, 0, 0]
+      },
+      {
+        "gbxName": "StadiumCircuitBase",
+        "coordOffset": [0, 0, 1]
+      },
+      {
+        "gbxName": "StadiumCircuitBase",
+        "coordOffset": [0, 0, 2]
+      },
+      {
+        "gbxName": "StadiumCircuitBorderStraight",
+        "coordOffset": [0, 0, 3],
+        "rotationOffset": 2
+      }
+    ]
+  },
+  {
+    "name": "circuit2composite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitcornercomposite",
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumCircuitBorderStraight",
+        "coordOffset": [0, 0, 0]
+      },
+      {
+        "gbxName": "StadiumCircuitBase",
+        "coordOffset": [0, 0, 1]
+      },
+      {
+        "gbxName": "StadiumCircuitBase",
+        "coordOffset": [0, 0, 2]
+      },
+      {
+        "gbxName": "StadiumCircuitBorderCornerIn",
+        "coordOffset": [0, 0, 3],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitBorderStraight",
+        "coordOffset": [1, 0, 0]
+      },
+      {
+        "gbxName": "StadiumCircuitBase",
+        "coordOffset": [1, 0, 1]
+      },
+      {
+        "gbxName": "StadiumCircuitBase",
+        "coordOffset": [1, 0, 2]
+      },
+      {
+        "gbxName": "StadiumCircuitBase",
+        "coordOffset": [1, 0, 3]
+      },
+      {
+        "gbxName": "StadiumCircuitBorderGTCurve2Out",
+        "coordOffset": [2, 0, 0],
+        "width": 2,
+        "depth": 2
+      },
+      {
+        "gbxName": "StadiumCircuitBase",
+        "coordOffset": [2, 0, 2]
+      },
+      {
+        "gbxName": "StadiumCircuitBase",
+        "coordOffset": [2, 0, 3]
+      },
+      {
+        "gbxName": "StadiumCircuitBorderStraight",
+        "coordOffset": [3, 0, 2],
+        "rotationOffset": 1
+      },
+      {
+        "gbxName": "StadiumCircuitBorderStraight",
+        "coordOffset": [3, 0, 3],
+        "rotationOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "circuitcornerin",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderCornerIn",
+    "rotationOffset": 3
+  },
+  {
+    "name": "circuitcrosscomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitslope1straightcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitslope2straightcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitslopeend",
+    "type": "block",
+    "gbxName": "StadiumCircuitSlopeEnd"
+  },
+  {
+    "name": "circuitslopeendcomposite",
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumCircuitBorderSlopeEndLeft",
+        "coordOffset": [0, 0, 0],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitSlopeEnd",
+        "coordOffset": [0, 0, 1],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitSlopeEnd",
+        "coordOffset": [0, 0, 2],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitBorderSlopeEndRight",
+        "coordOffset": [0, 0, 3],
+        "rotationOffset": 3
+      }
+    ]
+  },
+  {
+    "name": "circuitslopestart",
+    "type": "block",
+    "gbxName": "StadiumCircuitSlopeStart"
+  },
+  {
+    "name": "circuitslopestartcomposite",
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumCircuitBorderSlopeStartLeft",
+        "coordOffset": [0, 0, 0],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitSlopeStart",
+        "coordOffset": [0, 0, 1],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitSlopeStart",
+        "coordOffset": [0, 0, 2],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitBorderSlopeStartRight",
+        "coordOffset": [0, 0, 3],
+        "rotationOffset": 3
+      }
+    ]
+  },
+  {
+    "name": "circuitslopestraight",
+    "type": "block",
+    "gbxName": "StadiumCircuitSlopeStraight"
+  },
+  {
+    "name": "circuitsmallcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitsmallcornercomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitsmallcrosscomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitsmallslopeendcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitsmallsloperightstraightcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitsmallslopestartcomposite",
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumCircuitBorderSlopeStartLeft",
+        "coordOffset": [0, 0, 0],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitSlopeStart",
+        "coordOffset": [0, 0, 1],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitBorderSlopeStartRight",
+        "coordOffset": [0, 0, 2],
+        "rotationOffset": 3
+      }
+    ]
+  },
+  {
+    "name": "circuitsmallslopestraightcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitsmalltshapedcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitsmallturbocomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitsmallturbodowncomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitsmallturboleftcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitsmallturborightcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitsmallturboupcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitstraightclipright",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitstraightcliprightground",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuittshapedcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitturbocomposite",
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumCircuitBorderStraight",
+        "coordOffset": [0, 0, 0],
+        "rotationOffset": 1
+      },
+      {
+        "gbxName": "StadiumCircuitTurbo",
+        "coordOffset": [1, 0, 0]
+      },
+      {
+        "gbxName": "StadiumCircuitTurbo",
+        "coordOffset": [2, 0, 0]
+      },
+      {
+        "gbxName": "StadiumCircuitBorderStraight",
+        "coordOffset": [3, 0, 0],
+        "rotationOffset": 3
+      }
+    ]
+  },
+  {
+    "name": "circuitturbodowncomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitturboleftcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitturboleftcompositemirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitturboupcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "clip",
+    "type": "block",
+    "gbxName": "StadiumRoadMainClip"
+  },
+  {
+    "name": "controlglassbase",
+    "type": "block",
+    "gbxName": "StadiumControlRoadGlass",
+    "variant": 0
+  },
+  {
+    "name": "controlglasscorner",
+    "type": "block",
+    "gbxName": "StadiumControlRoadGlass",
+    "variant": 2
+  },
+  {
+    "name": "controlglasscross",
+    "type": "block",
+    "gbxName": "StadiumControlRoadGlass",
+    "variant": 5
+  },
+  {
+    "name": "controlglassdeadend",
+    "type": "block",
+    "gbxName": "StadiumControlRoadGlass",
+    "variant": 1
+  },
+  {
+    "name": "controlglassstraight",
+    "type": "block",
+    "gbxName": "StadiumControlRoadGlass",
+    "variant": 3
+  },
+  {
+    "name": "controlglasstshaped",
+    "type": "block",
+    "gbxName": "StadiumControlRoadGlass",
+    "variant": 4
+  },
+  {
+    "name": "controllightbase",
+    "type": "block",
+    "gbxName": "StadiumControlLight"
+  },
+  {
+    "name": "controllightstraight",
+    "type": "block",
+    "gbxName": "StadiumControlLightBase"
+  },
+  {
+    "name": "controlwallbase",
+    "type": "block",
+    "gbxName": "StadiumControlRoadCamera",
+    "variant": 0
+  },
+  {
+    "name": "controlwallcorner",
+    "type": "block",
+    "gbxName": "StadiumControlRoadCamera",
+    "variant": 2
+  },
+  {
+    "name": "controlwallcross",
+    "type": "block",
+    "gbxName": "StadiumControlRoadCamera",
+    "variant": 5
+  },
+  {
+    "name": "controlwalldeadend",
+    "type": "block",
+    "gbxName": "StadiumControlRoadCamera",
+    "variant": 1
+  },
+  {
+    "name": "controlwallscreenstraight",
+    "type": "block",
+    "gbxName": "StadiumControlRoadCamera",
+    "variant": 3
+  },
+  {
+    "name": "controlwallstraight",
+    "type": "block",
+    "gbxName": "StadiumControlRoadCamera",
+    "variant": 3
+  },
+  {
+    "name": "controlwalltshaped",
+    "type": "block",
+    "gbxName": "StadiumControlRoadCamera",
+    "variant": 4
+  },
+  {
+    "name": "corner",
+    "type": "block",
+    "gbxName": "StadiumRoadMain",
+    "variant": 2
+  },
+  {
+    "name": "cornerout",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderCornerOut"
+  },
+  {
+    "name": "cpflat_base",
+    "type": "block",
+    "gbxName": "StadiumCheckpointRingHRoad"
+  },
+  {
+    "name": "cpgrass",
+    "type": "block",
+    "gbxName": "StadiumGrassCheckpoint"
+  },
+  {
+    "name": "cp_base",
+    "type": "block",
+    "gbxName": "StadiumCheckpointRingV"
+  },
+  {
+    "name": "cross",
+    "type": "block",
+    "gbxName": "StadiumRoadMain",
+    "variant": 5
+  },
+  {
+    "name": "deadend",
+    "type": "block",
+    "gbxName": "StadiumRoadMain",
+    "variant": 1
+  },
+  {
+    "name": "diagin",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderDiagIn"
+  },
+  {
+    "name": "diagout",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderDiagOut"
+  },
+  {
+    "name": "diagoutairleftbottom",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "diagoutairlefttop",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "diagoutairrightbottom",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "diagoutairrighttop",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dirtbase",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dirtbase1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dirtbase15",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dirtbase3",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dirtbase5",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dirtbase7",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dirtclip",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dirtdeadend",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dirtdeadend12",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dirtdeadend4",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dirtdeadend8",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "endairleft",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeEndLeft"
+  },
+  {
+    "name": "endairright",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeEndRight"
+  },
+  {
+    "name": "fabriccornerin",
+    "type": "block",
+    "gbxName": "StadiumFabricCornerIn"
+  },
+  {
+    "name": "fabriccornerout",
+    "type": "block",
+    "gbxName": "StadiumFabricCornerOut"
+  },
+  {
+    "name": "fabricroof1x1",
+    "type": "block",
+    "gbxName": "StadiumFabricCross1x1"
+  },
+  {
+    "name": "fabricroof3x3",
+    "type": "block",
+    "gbxName": "StadiumFabricCross3x3"
+  },
+  {
+    "name": "fabricstraight",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "fabricstraight1x1",
+    "type": "block",
+    "gbxName": "StadiumFabricStraight1x1"
+  },
+  {
+    "name": "finish",
+    "type": "block",
+    "gbxName": "StadiumRoadMainFinishLine"
+  },
+  {
+    "name": "gt2curvelongcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gt2curveshortcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gt2wall1",
+    "type": "block",
+    "gbxName": "StadiumPlatformGTCurve2Wall1"
+  },
+  {
+    "name": "gt2wall2",
+    "type": "block",
+    "gbxName": "StadiumPlatformGTCurve2Wall2"
+  },
+  {
+    "name": "gt2wall4",
+    "type": "block",
+    "gbxName": "StadiumPlatformGTCurve2Wall4"
+  },
+  {
+    "name": "gt3curvelongcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gt3curveshortcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gt3wall1",
+    "type": "block",
+    "gbxName": "StadiumPlatformGTCurve3Wall1"
+  },
+  {
+    "name": "gt3wall2",
+    "type": "block",
+    "gbxName": "StadiumPlatformGTCurve3Wall2"
+  },
+  {
+    "name": "gt3wall4",
+    "type": "block",
+    "gbxName": "StadiumPlatformGTCurve3Wall4"
+  },
+  {
+    "name": "gt4",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltGTCurve4"
+  },
+  {
+    "name": "gt4curvelongcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gt4curveshortcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtcurve2",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTCurve2"
+  },
+  {
+    "name": "gtcurve2in",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderGTCurve2In",
+    "rotationOffset": 3
+  },
+  {
+    "name": "gtcurve2out",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderGTCurve2Out"
+  },
+  {
+    "name": "gtcurve3",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTCurve3"
+  },
+  {
+    "name": "gtcurve3in",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderGTCurve3In",
+    "rotationOffset": 3
+  },
+  {
+    "name": "gtcurve3out",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderGTCurve3Out",
+    "rotationOffset": 2
+  },
+  {
+    "name": "gtcurve4",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTCurve4"
+  },
+  {
+    "name": "gtcurve4in",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderGTCurve4In"
+  },
+  {
+    "name": "gtcurve4out",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderGTCurve4Out"
+  },
+  {
+    "name": "gtcurve5",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTCurve5"
+  },
+  {
+    "name": "gtcurve5out",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtdiag2x2",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag2x2"
+  },
+  {
+    "name": "gtdiag2x2mirror",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag2x2Mirror"
+  },
+  {
+    "name": "gtdiag2x2slopedown",
+    "type": "block",
+    "gbxName": "StadiumRoadMainYShapedDiag2SlopeDown"
+  },
+  {
+    "name": "gtdiag2x2slopeup",
+    "type": "block",
+    "gbxName": "StadiumRoadMainYShapedDiag2SlopeUp"
+  },
+  {
+    "name": "gtdiag2x2tilt",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag2x2Tilt"
+  },
+  {
+    "name": "gtdiag2x2tiltmirror",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag2x2TiltMirror"
+  },
+  {
+    "name": "gtdiag3x2",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag3x2"
+  },
+  {
+    "name": "gtdiag3x2mirror",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag3x2Mirror"
+  },
+  {
+    "name": "gtdiag3x2tilt",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag3x2Tilt"
+  },
+  {
+    "name": "gtdiag3x2tiltmirror",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag3x2TiltMirror"
+  },
+  {
+    "name": "gtdiag4x3",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag4x3"
+  },
+  {
+    "name": "gtdiag4x3mirror",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag4x3Mirror"
+  },
+  {
+    "name": "hole",
+    "type": "block",
+    "gbxName": "StadiumHole"
+  },
+  {
+    "name": "holepillar2front",
+    "type": "block",
+    "gbxName": "StadiumHolePillar2Front"
+  },
+  {
+    "name": "holepillar2line",
+    "type": "block",
+    "gbxName": "StadiumHolePillar2Line"
+  },
+  {
+    "name": "holepillar3",
+    "type": "block",
+    "gbxName": "StadiumHolePillar3"
+  },
+  {
+    "name": "holepillar",
+    "type": "block",
+    "gbxName": "StadiumHolePillar"
+  },
+  {
+    "name": "holepillarslope",
+    "type": "block",
+    "gbxName": "StadiumHolePillarSlope"
+  },
+  {
+    "name": "holepillartilt",
+    "type": "block",
+    "gbxName": "StadiumHolePillarTilt"
+  },
+  {
+    "name": "holeslope",
+    "type": "block",
+    "gbxName": "StadiumHoleSlope"
+  },
+  {
+    "name": "holetilt",
+    "type": "block",
+    "gbxName": "StadiumHoleTilt"
+  },
+  {
+    "name": "inflatable2composite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "inflatable4composite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "inflatable6composite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "inflatablecactus",
+    "type": "block",
+    "gbxName": "StadiumInflatableCactus"
+  },
+  {
+    "name": "inflatablecastle",
+    "type": "block",
+    "gbxName": "StadiumInflatableCastle"
+  },
+  {
+    "name": "inflatablecastlebig",
+    "type": "block",
+    "gbxName": "StadiumInflatableCastleBig"
+  },
+  {
+    "name": "inflatablecastledoor",
+    "type": "block",
+    "gbxName": "StadiumInflatableCastleDoor"
+  },
+  {
+    "name": "inflatablecomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "inflatablecorner",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "inflatablecornerpillar",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "inflatablecross",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "inflatablepalmtreeright",
+    "type": "block",
+    "gbxName": "StadiumInflatablePalmTree"
+  },
+  {
+    "name": "inflatablesnowtree",
+    "type": "block",
+    "gbxName": "StadiumInflatableSnowTree"
+  },
+  {
+    "name": "inflatabletshaped",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "inflatabletshapedpillar",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "inflatabletshapedpillarairscreen",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "inflatabletubepillar",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "inflatabletvcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "loopend",
+    "type": "block",
+    "gbxName": "StadiumPlatformLoopEnd"
+  },
+  {
+    "name": "loopleft",
+    "type": "block",
+    "gbxName": "StadiumLoopLeft"
+  },
+  {
+    "name": "looploopcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "looploopcompositemirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "loopquarter2composite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "loopquarter2compositemirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "loopquarter5composite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "loopquarter5compositemirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "loopright",
+    "type": "block",
+    "gbxName": "StadiumLoopRight"
+  },
+  {
+    "name": "loopstart",
+    "type": "block",
+    "gbxName": "StadiumPlatformLoopStart"
+  },
+  {
+    "name": "looptunnel4composite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "looptunnel4compositemirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "looptunnel8composite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "looptunnel8compositemirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "monument_stadiumsculpta",
+    "type": "block",
+    "gbxName": "StadiumSculptA"
+  },
+  {
+    "name": "monument_stadiumsculptb",
+    "type": "block",
+    "gbxName": "StadiumSculptB"
+  },
+  {
+    "name": "monument_stadiumsculptc",
+    "type": "block",
+    "gbxName": "StadiumSculptC"
+  },
+  {
+    "name": "multilap",
+    "type": "block",
+    "gbxName": "StadiumRoadMainStartFinishLine"
+  },
+  {
+    "name": "platformbase",
+    "type": "block",
+    "gbxName": "StadiumPlatformRoad"
+  },
+  {
+    "name": "platformcheckpoint",
+    "type": "block",
+    "gbxName": "StadiumPlatformCheckpoint"
+  },
+  {
+    "name": "platformcheckpointdown",
+    "type": "block",
+    "gbxName": "StadiumPlatformCheckpointDown"
+  },
+  {
+    "name": "platformcheckpointleft",
+    "type": "block",
+    "gbxName": "StadiumPlatformCheckpointLeft"
+  },
+  {
+    "name": "platformcheckpointright",
+    "type": "block",
+    "gbxName": "StadiumPlatformCheckpointRight"
+  },
+  {
+    "name": "platformcheckpointup",
+    "type": "block",
+    "gbxName": "StadiumPlatformCheckpointUp"
+  },
+  {
+    "name": "platformtoroad",
+    "type": "block",
+    "gbxName": "StadiumPlatformToRoadMain"
+  },
+  {
+    "name": "platformtshaped",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "poolbase",
+    "type": "block",
+    "gbxName": "StadiumWater"
+  },
+  {
+    "name": "poolclosed",
+    "type": "block",
+    "gbxName": "StadiumPool",
+    "variant": 13
+  },
+  {
+    "name": "poolcore",
+    "type": "block",
+    "gbxName": "StadiumWater"
+  },
+  {
+    "name": "poolcorner",
+    "type": "block",
+    "gbxName": "StadiumPool",
+    "variant": 10
+  },
+  {
+    "name": "poolcorner02",
+    "type": "block",
+    "gbxName": "StadiumPool",
+    "variant": 6
+  },
+  {
+    "name": "poolcornerin",
+    "type": "block",
+    "gbxName": "StadiumPool",
+    "variant": 9
+  },
+  {
+    "name": "poolcornerout",
+    "type": "block",
+    "gbxName": "StadiumPool",
+    "variant": 0
+  },
+  {
+    "name": "poolcross",
+    "type": "block",
+    "gbxName": "StadiumPool",
+    "variant": 4
+  },
+  {
+    "name": "poolcross02",
+    "type": "block",
+    "gbxName": "StadiumPool",
+    "variant": 3
+  },
+  {
+    "name": "poolcross03",
+    "type": "block",
+    "gbxName": "StadiumPool",
+    "variant": 1
+  },
+  {
+    "name": "pooldeadend",
+    "type": "block",
+    "gbxName": "StadiumPool",
+    "variant": 12
+  },
+  {
+    "name": "pooledge",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "pooledgecorner",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "pooledgecorner02",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "pooledgecorner1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "pooledgecornerout",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "pooledgecross",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "pooledgecross04",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "pooledgecross05",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "pooledgedeadend",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "pooledgestraight",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "pooledgetshape",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "poolstraight",
+    "type": "block",
+    "gbxName": "StadiumPool",
+    "variant": 11
+  },
+  {
+    "name": "poolstraightout",
+    "type": "block",
+    "gbxName": "StadiumPool",
+    "variant": 5
+  },
+  {
+    "name": "pooltshape",
+    "type": "block",
+    "gbxName": "StadiumPool",
+    "variant": 8
+  },
+  {
+    "name": "ramp",
+    "type": "block",
+    "gbxName": "StadiumRamp"
+  },
+  {
+    "name": "ramplow",
+    "type": "block",
+    "gbxName": "StadiumRampLow"
+  },
+  {
+    "name": "roadcircuit",
+    "type": "block",
+    "gbxName": "StadiumCircuitBase"
+  },
+  {
+    "name": "roadcircuitbumpdown",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "roadcircuitbumpup2",
+    "type": "block",
+    "gbxName": "StadiumCircuitBumpUp2"
+  },
+  {
+    "name": "roadcircuitbumpup",
+    "type": "block",
+    "gbxName": "StadiumCircuitBumpUp"
+  },
+  {
+    "name": "roadcircuithole",
+    "type": "block",
+    "gbxName": "StadiumCircuitHole"
+  },
+  {
+    "name": "roadcircuitloopstart",
+    "type": "block",
+    "gbxName": "StadiumCircuitLoopStart"
+  },
+  {
+    "name": "roadcircuitpillar1",
+    "type": "block",
+    "gbxName": "StadiumCircuitPillar1"
+  },
+  {
+    "name": "roadcircuitpillar2",
+    "type": "block",
+    "gbxName": "StadiumCircuitPillar2"
+  },
+  {
+    "name": "roadcircuitpillar3",
+    "type": "block",
+    "gbxName": "StadiumCircuitPillar3"
+  },
+  {
+    "name": "roadcircuitpillar5",
+    "type": "block",
+    "gbxName": "StadiumCircuitPillar5"
+  },
+  {
+    "name": "roadcircuitpillar6",
+    "type": "block",
+    "gbxName": "StadiumCircuitPillar6"
+  },
+  {
+    "name": "roadcircuitpillar7",
+    "type": "block",
+    "gbxName": "StadiumCircuitPillar7"
+  },
+  {
+    "name": "roadcircuitrampbig",
+    "type": "block",
+    "gbxName": "StadiumCircuitRampBig"
+  },
+  {
+    "name": "roadcircuitrampsmall1x05",
+    "type": "block",
+    "gbxName": "StadiumCircuitRampSmall1x05"
+  },
+  {
+    "name": "roadcircuitrampsmall1x1",
+    "type": "block",
+    "gbxName": "StadiumCircuitRampSmall1x1"
+  },
+  {
+    "name": "roadcircuitturbo",
+    "type": "block",
+    "gbxName": "StadiumCircuitTurbo"
+  },
+  {
+    "name": "roadcircuitturbodown",
+    "type": "block",
+    "gbxName": "StadiumCircuitTurboDown"
+  },
+  {
+    "name": "roadcircuitturboleft",
+    "type": "block",
+    "gbxName": "StadiumCircuitTurboLeft"
+  },
+  {
+    "name": "roadcircuitturboright",
+    "type": "block",
+    "gbxName": "StadiumCircuitTurboRight"
+  },
+  {
+    "name": "roadcircuitturboup",
+    "type": "block",
+    "gbxName": "StadiumCircuitTurboUp"
+  },
+  {
+    "name": "roaddirtbase",
+    "type": "block",
+    "gbxName": "StadiumRoadDirt",
+    "variant": 0
+  },
+  {
+    "name": "roaddirtbasea",
+    "type": "block",
+    "gbxName": "StadiumRoadDirt",
+    "variant": 0
+  },
+  {
+    "name": "roaddirtbridge",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtToRoadDirtHighBridge"
+  },
+  {
+    "name": "roaddirtcheckpoint",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtCheckpoint"
+  },
+  {
+    "name": "roaddirtclip",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtClip"
+  },
+  {
+    "name": "roaddirtcorner",
+    "type": "block",
+    "gbxName": "StadiumRoadDirt",
+    "variant": 2
+  },
+  {
+    "name": "roaddirtcross",
+    "type": "block",
+    "gbxName": "StadiumRoadDirt",
+    "variant": 5
+  },
+  {
+    "name": "roaddirtdeadend",
+    "type": "block",
+    "gbxName": "StadiumRoadDirt",
+    "variant": 1
+  },
+  {
+    "name": "roaddirtfencecorner",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "roaddirtfencestraight",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "roaddirtgtcurve2",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtGTCurve2"
+  },
+  {
+    "name": "roaddirtgtcurve3",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtGTCurve3"
+  },
+  {
+    "name": "roaddirthighbase",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHigh",
+    "variant": 0
+  },
+  {
+    "name": "roaddirthighcheckpoint",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHighCheckpoint"
+  },
+  {
+    "name": "roaddirthighclip",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHighClip"
+  },
+  {
+    "name": "roaddirthighcorner",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHigh",
+    "variant": 2
+  },
+  {
+    "name": "roaddirthighcross",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHigh",
+    "variant": 5
+  },
+  {
+    "name": "roaddirthighdeadend",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHigh",
+    "variant": 1
+  },
+  {
+    "name": "roaddirthighdeadenda",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "roaddirthighdeadendb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "roaddirthighfencecorner",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHighFenceCorner"
+  },
+  {
+    "name": "roaddirthighfencestraight",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHighFenceStraight"
+  },
+  {
+    "name": "roaddirthighgtcurve3",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHighGTCurve3"
+  },
+  {
+    "name": "roaddirthighstraight",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHigh",
+    "variant": 3
+  },
+  {
+    "name": "roaddirthightoroad",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHighToRoad"
+  },
+  {
+    "name": "roaddirthightshape",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHigh",
+    "variant": 4
+  },
+  {
+    "name": "roaddirthilltilt",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHillTiltStraight"
+  },
+  {
+    "name": "roaddirthilltiltclip1left",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "roaddirthilltiltclip1right",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "roaddirthilltiltclipleft",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHillTiltClipLeft"
+  },
+  {
+    "name": "roaddirthilltiltclipright",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHillTiltClipRight"
+  },
+  {
+    "name": "roaddirthilltiltcorner",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "roaddirthilltiltcornerin",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHillTiltCornerIn"
+  },
+  {
+    "name": "roaddirthilltiltcornerout",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHillTiltCornerOut"
+  },
+  {
+    "name": "roaddirthilltilttoroadcornerleft",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHillTiltCornerLeft"
+  },
+  {
+    "name": "roaddirthilltilttoroadcornerright",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHillTiltCornerRight"
+  },
+  {
+    "name": "roaddirthilltilttoroadleft",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHillTiltToRoadLeft"
+  },
+  {
+    "name": "roaddirthilltilttoroadright",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtHillTiltToRoadRight"
+  },
+  {
+    "name": "roaddirtscurve",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtDiagonaleLeft"
+  },
+  {
+    "name": "roaddirtscurvemirror",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtDiagonaleRight"
+  },
+  {
+    "name": "roaddirtstraight",
+    "type": "block",
+    "gbxName": "StadiumRoadDirt",
+    "variant": 3
+  },
+  {
+    "name": "roaddirttoroad",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtToRoad"
+  },
+  {
+    "name": "roaddirttoroaddirthigh",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtToRoadDirtHigh"
+  },
+  {
+    "name": "roaddirttoroaddirthigh2",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtToRoadDirtHigh2"
+  },
+  {
+    "name": "roaddirttoroaddirthighcross",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtToRoadDirtHighCross"
+  },
+  {
+    "name": "roaddirttshape",
+    "type": "block",
+    "gbxName": "StadiumRoadDirt",
+    "variant": 4
+  },
+  {
+    "name": "roaddirtturbo",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtTurbo"
+  },
+  {
+    "name": "roaddirtwavex",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtWave_x1"
+  },
+  {
+    "name": "roaddirtwavex2",
+    "type": "block",
+    "gbxName": "StadiumRoadDirtWave_x2"
+  },
+  {
+    "name": "signdown",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "signleft",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "signright",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "signup",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "signwarning",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "slopebase2",
+    "type": "block",
+    "gbxName": "StadiumRoadMainSlopeBase2"
+  },
+  {
+    "name": "slopebase",
+    "type": "block",
+    "gbxName": "StadiumRoadMainSlopeBase"
+  },
+  {
+    "name": "slopecornerinairleftbottom",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeCornerInLeftBottom"
+  },
+  {
+    "name": "slopecornerinairlefttop",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeCornerInLeftTop"
+  },
+  {
+    "name": "slopecornerinairrightbottom",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeCornerInRightBottom"
+  },
+  {
+    "name": "slopecornerinairrighttop",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeCornerInRightTop"
+  },
+  {
+    "name": "slopecornerleftcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "slopecornerleftcompositemirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "slopecorneroutairleftbottom",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "slopecorneroutairlefttop",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeCornerOutLeftTop"
+  },
+  {
+    "name": "slopecorneroutairrightbottom",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeCornerOutRightBottom"
+  },
+  {
+    "name": "slopecorneroutairrighttop",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeCornerOutRightTop"
+  },
+  {
+    "name": "slopecornerrightcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "slopecornerrightcompositemirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "slopediaginairleftbottom",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeDiagInLeftBottom"
+  },
+  {
+    "name": "slopediaginairlefttop",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeDiagInLeftTop"
+  },
+  {
+    "name": "slopediaginairrightbottom",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeDiagInRightBottom"
+  },
+  {
+    "name": "slopediaginairrighttop",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeDiagInRightTop"
+  },
+  {
+    "name": "slopegtcurve2inleftbottom",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeGTCurve2InLeftBottom"
+  },
+  {
+    "name": "slopegtcurve2inlefttop",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeGTCurve2InLeftTop"
+  },
+  {
+    "name": "slopegtcurve2inrightbottom",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeGTCurve2InRightBottom"
+  },
+  {
+    "name": "slopegtcurve2inrighttop",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeGTCurve2InRightTop"
+  },
+  {
+    "name": "slopegtcurve2outleftbottom",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeGTCurve2OutLeftBottom"
+  },
+  {
+    "name": "slopegtcurve2outlefttop",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeGTCurve2OutLeftTop",
+    "rotationOffset": 3
+  },
+  {
+    "name": "slopegtcurve2outrightbottom",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeGTCurve2OutRightBottom",
+    "rotationOffset": 1
+  },
+  {
+    "name": "slopegtcurve2outrighttop",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeGTCurve2OutRightTop",
+    "rotationOffset": 2
+  },
+  {
+    "name": "slopegtdiag2x2",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag2x2Slope"
+  },
+  {
+    "name": "slopegtdiag2x2mirror",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag2x2SlopeMirror"
+  },
+  {
+    "name": "slopegtdiag3x2",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag3x2Slope"
+  },
+  {
+    "name": "slopegtdiag3x2mirror",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag3x2SlopeMirror"
+  },
+  {
+    "name": "slopegtdiag4x3",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag4x3Slope"
+  },
+  {
+    "name": "slopegtdiag4x3mirror",
+    "type": "block",
+    "gbxName": "StadiumRoadMainGTDiag4x3SlopeMirror"
+  },
+  {
+    "name": "slopeleftstraightcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "sloperightstraightcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "slopesmallcornerleftcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "slopesmallcornerleftcompositemirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "slopesmallcornerrightcomposite",
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumCircuitBorderSlopeStraightLeft",
+        "coordOffset": [0, 0, 0],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitSlopeStraight",
+        "coordOffset": [0, 0, 1],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitBorderSlopeCornerInRightBottom",
+        "coordOffset": [0, 0, 2],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitBorderSlopeGTCurve2OutLeftTop",
+        "coordOffset": [1, 2, 0],
+        "rotationOffset": 3,
+        "width": 2,
+        "depth": 2
+      },
+      {
+        "gbxName": "StadiumCircuitSlopeStraight",
+        "coordOffset": [1, 2, 2],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitBorderSlopeStraightTop",
+        "coordOffset": [2, 4, 2],
+        "rotationOffset": 3
+      }
+    ]
+  },
+  {
+    "name": "slopesmallcornerrightcompositemirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "slopestraight",
+    "type": "block",
+    "gbxName": "StadiumRoadMainSlopeStraight"
+  },
+  {
+    "name": "slopeubottom",
+    "type": "block",
+    "gbxName": "StadiumRoadMainSlopeUBottom"
+  },
+  {
+    "name": "slopeutop",
+    "type": "block",
+    "gbxName": "StadiumRoadMainSlopeUTop"
+  },
+  {
+    "name": "stadiumroadmainyshaped_gtcurve2",
+    "type": "block",
+    "gbxName": "StadiumRoadMainYShapedCurve2"
+  },
+  {
+    "name": "stadiumroadmainyshaped_gtdiag2x2",
+    "type": "block",
+    "gbxName": "StadiumRoadMainYShapedDiag2"
+  },
+  {
+    "name": "start",
+    "type": "block",
+    "gbxName": "StadiumRoadMainStartLine"
+  },
+  {
+    "name": "startleft",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeStartLeft"
+  },
+  {
+    "name": "startright",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeStartRight"
+  },
+  {
+    "name": "straight",
+    "type": "block",
+    "gbxName": "StadiumRoadMain",
+    "variant": 3
+  },
+  {
+    "name": "straightairbottom",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeStraightBottom"
+  },
+  {
+    "name": "straightairleft",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeStraightLeft"
+  },
+  {
+    "name": "straightairright",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeStraightRight"
+  },
+  {
+    "name": "straightairtop",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderSlopeStraightTop"
+  },
+  {
+    "name": "straightcircuit",
+    "type": "block",
+    "gbxName": "StadiumCircuitBorderStraight"
+  },
+  {
+    "name": "straightclipleft",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "straightclipright",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "stretch",
+    "type": "block",
+    "gbxName": "StadiumRoadStretch"
+  },
+  {
+    "name": "stretchslope",
+    "type": "block",
+    "gbxName": "StadiumRoadStretchSlope"
+  },
+  {
+    "name": "stretchtilt",
+    "type": "block",
+    "gbxName": "StadiumStretchTilt"
+  },
+  {
+    "name": "tiltclipleft",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltClipLeft"
+  },
+  {
+    "name": "tiltclipright",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltClipRight"
+  },
+  {
+    "name": "tiltcorner",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltCorner"
+  },
+  {
+    "name": "tiltcornerdownleft",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltCornerDownLeft"
+  },
+  {
+    "name": "tiltcornerdownright",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltCornerDownRight"
+  },
+  {
+    "name": "tiltcornerupleft",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltCornerUpLeft"
+  },
+  {
+    "name": "tiltcornerupright",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltCornerUpRight"
+  },
+  {
+    "name": "tiltgtcurve2",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltGTCurve2"
+  },
+  {
+    "name": "tiltgtcurve2downleft",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltGTCurve2DownLeft"
+  },
+  {
+    "name": "tiltgtcurve2downright",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltGTCurve2DownRight"
+  },
+  {
+    "name": "tiltgtcurve2upleft",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltGTCurve2UpLeft"
+  },
+  {
+    "name": "tiltgtcurve2upright",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltGTCurve2UpRight"
+  },
+  {
+    "name": "tiltgtcurve3",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltGTCurve3"
+  },
+  {
+    "name": "tiltstraight",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltStraight"
+  },
+  {
+    "name": "tilttransition1left",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltTransition1Left"
+  },
+  {
+    "name": "tilttransition1right",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltTransition1Right"
+  },
+  {
+    "name": "tilttransition2curveleft",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltTransition2CurveLeft"
+  },
+  {
+    "name": "tilttransition2curveright",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltTransition2CurveRight"
+  },
+  {
+    "name": "tilttransition2diagleft",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltTransition2DiagLeft"
+  },
+  {
+    "name": "tilttransition2diagright",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltTransition2DiagRight"
+  },
+  {
+    "name": "tilttransition2left",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltTransition2Left"
+  },
+  {
+    "name": "tilttransition2right",
+    "type": "block",
+    "gbxName": "StadiumRoadTiltTransition2Right"
+  },
+  {
+    "name": "toroad2",
+    "type": "block",
+    "gbxName": "StadiumPlatformToRoad2"
+  },
+  {
+    "name": "toroad2mirror",
+    "type": "block",
+    "gbxName": "StadiumPlatformToRoad2Mirror"
+  },
+  {
+    "name": "toroad",
+    "type": "block",
+    "gbxName": "StadiumPlatformToRoad"
+  },
+  {
+    "name": "trap",
+    "type": "block",
+    "gbxName": "StadiumRoadMainFW"
+  },
+  {
+    "name": "trapdown",
+    "type": "block",
+    "gbxName": "StadiumRoadMainTurboDown"
+  },
+  {
+    "name": "trapleft",
+    "type": "block",
+    "gbxName": "StadiumRoadMainTurboLeft"
+  },
+  {
+    "name": "trapright",
+    "type": "block",
+    "gbxName": "StadiumRoadMainTurboRight"
+  },
+  {
+    "name": "trapup",
+    "type": "block",
+    "gbxName": "StadiumRoadMainTurboUp"
+  },
+  {
+    "name": "tshaped",
+    "type": "block",
+    "gbxName": "StadiumRoadMain",
+    "variant": 4
+  },
+  {
+    "name": "turbo",
+    "type": "block",
+    "gbxName": "StadiumRoadMainTurbo"
+  },
+  {
+    "name": "turbodown",
+    "type": "block",
+    "gbxName": "StadiumRoadMainTurboDown"
+  },
+  {
+    "name": "turboleft",
+    "type": "block",
+    "gbxName": "StadiumRoadMainTurboLeft"
+  },
+  {
+    "name": "turboright",
+    "type": "block",
+    "gbxName": "StadiumRoadMainTurboRight"
+  },
+  {
+    "name": "turboup",
+    "type": "block",
+    "gbxName": "StadiumRoadMainTurboUp"
+  },
+  {
+    "name": "wall1",
+    "type": "block",
+    "gbxName": "StadiumPlatformWall1"
+  },
+  {
+    "name": "wall2",
+    "type": "block",
+    "gbxName": "StadiumPlatformWall2"
+  },
+  {
+    "name": "wall2pub",
+    "type": "block",
+    "gbxName": "StadiumPlatformWallPub2"
+  },
+  {
+    "name": "wall4",
+    "type": "block",
+    "gbxName": "StadiumPlatformWall4"
+  },
+  {
+    "name": "wallborder",
+    "type": "block",
+    "gbxName": "StadiumPlatformWallBorder"
+  },
+  {
+    "name": "zeppelin",
+    "type": "block",
+    "gbxName": "StadiumAirship"
+  },
+  {
+    "name": "zeppelintvc",
+    "type": "block",
+    "gbxName": "StadiumAirship"
+  },
+  {
+    "name": "poolcross04",
+    "type": "block",
+    "gbxName": "StadiumPool",
+    "variant": 2
+  }
+]

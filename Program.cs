@@ -5,6 +5,7 @@ using System.IO;
 using TmEssentials;
 using OctaneToGbx;
 using NLua;
+using Newtonsoft.Json.Linq;
 
 Gbx.LZO = new MiniLZO();
 
@@ -15,6 +16,14 @@ foreach (LuaTable piece in pieces.Values)
 {
     Translator.pieceData.Add(piece["Name"] as string, new Piece(Convert.ToInt32(piece["Width"]), Convert.ToInt32(piece["Height"]), Convert.ToInt32(piece["Depth"])));
     Console.WriteLine($"{piece["Name"]} {piece["Width"]} {piece["Height"]} {piece["Depth"]}");
+}
+
+var wiiPieceDataTxt = File.ReadAllText(@"C:\Users\ctrah\Documents\GitHub\OctaneToGbx\pieces\stadium.json");
+var wiiPieceData = JArray.Parse(wiiPieceDataTxt);
+foreach (var piece in wiiPieceData)
+{
+    string name = piece["name"]!.ToString()!;
+    Translator.wiiPieceData.Add(name, piece);
 }
 
 string[] levels = ["practice", "easy", "medium", "hard", "extreme", "bonus"];
