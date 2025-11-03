@@ -70,7 +70,7 @@ namespace OctaneToGbx
                     TMBlocks.Add(new CGameCtnBlock()
                     {
                         Name = "StadiumCircuitBorderStraight",
-                        Direction = (Direction)((7 - Rotation) % 4),
+                        Direction = (Direction)((5 - Rotation) % 4),
                         Coord = Translate(0, 0),
                         Variant = (byte)DecodeVariant(),
                         IsGround = Y == 0,
@@ -94,7 +94,7 @@ namespace OctaneToGbx
                     TMBlocks.Add(new CGameCtnBlock()
                     {
                         Name = "StadiumCircuitBorderStraight",
-                        Direction = (Direction)((5 - Rotation) % 4),
+                        Direction = (Direction)((7 - Rotation) % 4),
                         Coord = Translate(3, 0),
                         Variant = (byte)DecodeVariant(),
                         IsGround = Y == 0,
@@ -444,7 +444,7 @@ namespace OctaneToGbx
             else if (Rotation == 2)
                 return new Int3(X - offX - w + 1 - 1, Y + 1, Z + piece.Depth - 1 - offZ - d + 1 - 1);
             else if (Rotation == 1)
-                return new Int3(X + depth - 1 - offZ - 1, Y + 1, Z - width + 1 + offX - 1);
+                return new Int3(X + depth - 1 - offZ - 1, Y + 1, Z + offX - 1);
             else
                 return new Int3(X - offZ - d + 1 - 1, Y + 1, Z - offX - w + 1 - 1);
         }
@@ -458,7 +458,7 @@ namespace OctaneToGbx
             else if (Rotation == 2)
                 return new Int3(X - offX - w + 1 - 1, Y + offY + 1, Z + piece.Depth - 1 - offZ - d + 1 - 1);
             else if (Rotation == 1)
-                return new Int3(X + piece.Depth - 1 - offZ - 1, Y + offY + 1, Z - piece.Width + 1 + offX - 1);
+                return new Int3(X + piece.Depth - 1 - offZ - 1, Y + offY + 1, Z + offX - 1);
             else
                 return new Int3(X - offZ - d + 1 - 1, Y + offY + 1, Z + offX - 1);
         }

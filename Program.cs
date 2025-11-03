@@ -50,6 +50,8 @@ foreach (string level in levels)
                     map.PlaceBlock(tmBlock);
             }
         }
+
+        map.Decoration = new Ident(wiiMap.TimeOfDay, "Stadium", "Nadeo");
         map.Save($@"C:\Users\ctrah\Documents\TrackMania\Tracks\Challenges\My Challenges\Stadium{Convert.ToChar(Array.IndexOf(levels, level) + 0x41)}{i + 1} Wii.Challenge.Gbx", new()
         {
             PackDescVersion = 2

@@ -21,13 +21,13 @@ namespace OctaneToGbx
     class Map
     {
         public EnviID Environment { get; set; }
-        public int TimeOfDay { get; set; }
+        public string TimeOfDay { get; set; }
         public TimeInt32 AuthorTime { get; set; }
         public int LapCount { get; set; }
         public List<Block> Blocks { get; set; } = [];
 
         public Map() { }
-        public Map(int environment, int timeOfDay, TimeInt32 authorTime, int lapCount)
+        public Map(int environment, string timeOfDay, TimeInt32 authorTime, int lapCount)
         {
             Environment = (EnviID)environment;
             TimeOfDay = timeOfDay;
@@ -47,7 +47,8 @@ namespace OctaneToGbx
                         Environment = (EnviID)Convert.ToInt32(entry[2]);
                         break;
                     case "TimeOfDay":
-                        TimeOfDay = Convert.ToInt32(entry[2]);
+                        string[] times = ["Sunrise", "Day", "Sunset"];
+                        TimeOfDay = times[Convert.ToInt32(entry[2])];
                         break;
                     case "AuthorTime":
                         AuthorTime = new TimeInt32((int)(Convert.ToDouble(entry[2]) * 1000));
