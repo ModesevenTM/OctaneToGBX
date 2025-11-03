@@ -669,22 +669,22 @@
   {
     "name": "diagoutairleftbottom",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumCircuitBorderSlopeDiagOutLeftBottom"
   },
   {
     "name": "diagoutairlefttop",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumCircuitBorderSlopeDiagOutLeftTop"
   },
   {
     "name": "diagoutairrightbottom",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumCircuitBorderSlopeDiagOutRightBottom"
   },
   {
     "name": "diagoutairrighttop",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumCircuitBorderSlopeDiagOutRightTop"
   },
   {
     "name": "dirtbase",
@@ -773,8 +773,21 @@
   },
   {
     "name": "fabricstraight",
-    "type": "block",
-    "gbxName": ""
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumFabricStraight1x1",
+        "coordOffset": [0, 0, 0]
+      },
+      {
+        "gbxName": "StadiumFabricStraight1x1",
+        "coordOffset": [0, 0, 1]
+      },
+      {
+        "gbxName": "StadiumFabricStraight1x1",
+        "coordOffset": [0, 0, 2]
+      }
+    ]
   },
   {
     "name": "fabricstraight1x1",
@@ -1057,17 +1070,22 @@
   {
     "name": "inflatablecorner",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumInflatableSupport",
+    "rotationOffset": 1,
+    "variant": 5
   },
   {
     "name": "inflatablecornerpillar",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumInflatablePillar",
+    "rotationOffset": 1,
+    "variant": 5
   },
   {
     "name": "inflatablecross",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumInflatablePillar",
+    "variant": 0
   },
   {
     "name": "inflatablepalmtreeright",
@@ -1082,22 +1100,27 @@
   {
     "name": "inflatabletshaped",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumInflatableSupport",
+    "rotationOffset": 1,
+    "variant": 4
   },
   {
     "name": "inflatabletshapedpillar",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumInflatablePillar",
+    "rotationOffset": 1,
+    "variant": 4
   },
   {
     "name": "inflatabletshapedpillarairscreen",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumInflatableAdvert",
+    "variant": 3
   },
   {
     "name": "inflatabletubepillar",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumInflatableTube"
   },
   {
     "name": "inflatabletvcomposite",
@@ -1197,7 +1220,8 @@
   {
     "name": "platformbase",
     "type": "block",
-    "gbxName": "StadiumPlatformRoad"
+    "gbxName": "StadiumPlatformRoad",
+    "variant": 0
   },
   {
     "name": "platformcheckpoint",
@@ -1232,7 +1256,8 @@
   {
     "name": "platformtshaped",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumPlatformRoad",
+    "variant": 4
   },
   {
     "name": "poolbase",
@@ -1529,12 +1554,12 @@
   {
     "name": "roaddirtfencecorner",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumRoadDirtFenceCorner"
   },
   {
     "name": "roaddirtfencestraight",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumRoadDirtFenceStraight"
   },
   {
     "name": "roaddirtgtcurve2",
@@ -1583,12 +1608,14 @@
   {
     "name": "roaddirthighdeadenda",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumRoadDirtHigh",
+    "variant": 1
   },
   {
     "name": "roaddirthighdeadendb",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumRoadDirtHigh",
+    "variant": 1
   },
   {
     "name": "roaddirthighfencecorner",
@@ -1649,8 +1676,19 @@
   },
   {
     "name": "roaddirthilltiltcorner",
-    "type": "block",
-    "gbxName": ""
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumRoadDirtHillTiltStraight",
+        "coordOffset": [0, 0, 0],
+        "depth": 2
+      },
+      {
+        "gbxName": "StadiumRoadDirtHillTiltStraight",
+        "coordOffset": [1, 0, 0],
+        "depth": 2
+      }
+    ]
   },
   {
     "name": "roaddirthilltiltcornerin",
@@ -1807,7 +1845,7 @@
   {
     "name": "slopecorneroutairleftbottom",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumCircuitSlopeCornerInLeftBottom"
   },
   {
     "name": "slopecorneroutairlefttop",
