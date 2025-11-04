@@ -1,0 +1,1822 @@
+[
+  {
+    "name": "barriere",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "barrierecliff",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "base",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "baseairsupport",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "baseground1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislope4",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislope4gtcurve4",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislope4gtcurve4mirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislopea",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislopeb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislopec",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislopeend",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislopeendgtcurve2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislopeendgtcurve2mirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bisloperoada",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bisloperoadb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislopestart",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislopestartgtcurve2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "bislopestartgtcurve2mirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "borderramp",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "borderrampcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "borderrampmirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "checkpointborder",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "checkpointcircuit",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "checkpoint",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuit90corner",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuithighbislope2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuithighbislope2gtcurve2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuithighbislope2gtcurve2mirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuithighbislopea",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuithighbislopeb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuithighbridgegt4x4",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuithighbridgegt4x4mirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuithighcheckpoint",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuithighclipleft",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuithighclipleftcliff",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuithighclipright",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuithighcliprightcliff",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuithighcross",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuithighgtcurve3",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuithighstraight",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitramp",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitstraightcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuittrapcomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "circuitturbocomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cliffbislope4",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cliffbislope4gtcurve4",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cliffbislope4gtcurve4mirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cliffbislopecomposite",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cliffbislopegtcurves",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cliffbislopegtcurvesmirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "clip",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "clipleft",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "clipleftcliff",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "clipright",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cliprightcliff",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastalfinish",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastalstart",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastboats",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastclipgroundleft",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastclipgroundright",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastfishboat",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastlighthouse01",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastmarina",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastroadcheckpoint",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastroadfinish",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastroadmultilap",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastroadramp1l",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastroadramp1r",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastroadramp2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastroadramp3l",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastroadramp3r",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastroadstart",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastroadtrap",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastroadturbo",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastsailing",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttreesbuisson1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttreescypres2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttreescypres3",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttreesminipalmtree1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttreesminipalmtree2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttreesolivetree",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttreespalmtree",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttreespalmtree2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttreespinetree1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttreespinetree2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttreespinetree3",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttreespinetrees",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttreespinetrees3",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttreespinetrees4",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttunnelcheckpoint",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttunnelclip",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttunnelclip01",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttunnelclip02",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttunnelclip03",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttunnelcorner",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttunnelentry",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttunnelentry2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttunnelgtcurve2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttunnelgtcurve3",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttunnelslope4",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttunnelslopebase",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttunnelstraighta",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttunneltrap",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coasttunnelturbo",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastyachta",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "coastyachtb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "corner1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "corner",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornerina",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornerout",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichebase",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichebase1a",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichebase1croisette",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichecheckpointleft",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichecheckpointright",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornicheclipleftin",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornicheclipleftin1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornicheclipleftout",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichecliprightin",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichecliprightin1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichecliprightout",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichecorner",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichecornera",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichecornercroisette",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadenda",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadenda01",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadenda02",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadenda1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendbridge",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendc",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendcroisettea",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendcroisetteb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendcroisettewalla",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendcroisettewallb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendd",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadende",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendf",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendg",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendh",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendi",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendj",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendwalla",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendwallb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichedeadendwallc",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichegt2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichegt2a",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichegt3x2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cornichegt3x2mirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cross1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "cross",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffbase",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffbase15",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffbase15a",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffbase15b",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffbase15c",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffbase3",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffbase3a",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffbase5",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffbase5a",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffbase7",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffcorner",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffcorner8",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffcorner8a",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffcornera",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffcornerb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffcornerc",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffcross",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffcrossa",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffcrossb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffcrossc",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffdeadend",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffdeadend1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffdeadend12",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffdeadend4",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffdeadend8",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffdeadenda",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffdeadendb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffdeadendc",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffdeadendd",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffdeadende",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffstraighta",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffstraightb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffstraightc",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffstraightd",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dcliffstraighte",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dclifftshaped",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dclifftshapeda",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dclifftshapedb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dclifftshapedc",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "deadendaira",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "deadendairb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "deadendairc",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "deadendairsupporta",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "deadendairsupportb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "deadendairsupportc",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "deadend",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "deadendgroundbare",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "deadendgroundmur",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "diagina",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "diaginfull",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "diagouta",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "diagoutfull",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dirtbase",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "dirtclip",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "finishborder",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "finishcircuit",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "finish",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "finishground1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtbislope1curve3",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtbislope1curve3mirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtcurve2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtcurve2fulla",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtcurve2in",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtcurve2out",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtcurve3",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtcurve3full",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtcurve3in",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtcurve3out",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtcurve4x4",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtcurve5x5",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtdiag4",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "gtdiag4mirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "hawkramp1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "hawkramp2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "hawkramp3",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "hawkramp",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "hawkramppillara1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "hawkramppillara2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "hawkramppillara3",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "house01",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "house02",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "house03",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "looping_hole",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "looping_loopleft",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "looping_loopright",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "looping_slopebase",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "loopleft",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "loopright",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "magiclandclip",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "multilapborder",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "multilapcircuit",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "roadslope",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "roadtocircuit",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "signdown",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "signleft",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "signright",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "signup",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "signwarning",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "slopebase",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "speedtrapdownsupport",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "speedtrap",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "speedtrapupsupport",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "startborder",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "startcircuit",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "start",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "startground2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "straight1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "straight1collapse",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "straight1hazard",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "straightadverta",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "straightadvertb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "straightgrounda",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "straightgroundb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "stuntbase",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "stuntcorner",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "stuntcross",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "stuntdeadend",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "stuntstraight",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "stunttshaped",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "transitioncorner",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "transitioncornermirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "transitionleft",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "transitionright",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "transitionslope",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "transitionslopemirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "transitionsmallleft",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "transitionsmallright",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "transitiontshaped",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "trap",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "trapleft",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "trapright",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "tshaped",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "tshapedgrounda",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "turbo2downsupport",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "turbo2upsupport",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "turbo",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "turboleft",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "turboright",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "twistedgt2x2",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "twistedgt2x2mirror",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "watercliff_harborbase",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "watercliff_harborclip",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "watercliff_harbordeadend",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "watercliff_seabase",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "watercliff_seaclip",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "watercliff_subseabase1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "watercliff_subseabase3",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "watercliff_subseabase5",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "watercliff_subseabase7",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "watercliff_subseacorner",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "watercliff_subseacorner8",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "watercliff_subseadeadend",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "watercliff_subseadeadend12",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "watercliff_subseastraight",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "watercliff_subseatshaped",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffbase",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffbase15",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffbase15a",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffbase15b",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffbase15c",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffbase1a",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffbase1b",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffbase1base",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffbase1c",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffbase3",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffbase3a",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffbase5",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffbase7",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffbase7a",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffbase7b",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffcorner",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffcorner8",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffcorner8a",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffcorner8b",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffcorner8c",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffcornerb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffcross",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadend",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadend02",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadend1",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadend12",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadend12a",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadend12b",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadend12c",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadend4",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadend4a",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadend4b",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadend8",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadend8a",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadend8b",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadenda",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadendb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadendc",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadendd",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadende",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffdeadendf",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffstraight",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffstraighta",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffstraightb",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffstraightc",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffstraightd",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffstraighte",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffstraightf",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wcliffstraightg",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wclifftoroadclip",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wclifftshaped",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wclifftshapeda",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wclifftshapedc",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wclifftshapedd",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "wclifftshapede",
+    "type": "block",
+    "gbxName": ""
+  },
+  {
+    "name": "works",
+    "type": "block",
+    "gbxName": ""
+  }
+]
