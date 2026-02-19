@@ -2,22 +2,23 @@
   {
     "name": "adverta",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedAdvertising"
   },
   {
     "name": "barreljump",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedBarrelJump"
   },
   {
     "name": "barrels",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedClassicBarrels"
   },
   {
     "name": "base",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRoad",
+    "variant": 0
   },
   {
     "name": "beachbase15a",
@@ -557,7 +558,7 @@
   {
     "name": "checkpointroad",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedClassicCheckpoint"
   },
   {
     "name": "cliffbase0",
@@ -747,62 +748,71 @@
   {
     "name": "containers",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedClassicContainers"
   },
   {
     "name": "corner",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRoad",
+    "variant": 2
   },
   {
     "name": "cross",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRoad",
+    "variant": 5
   },
   {
     "name": "deadend",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRoad",
+    "variant": 1
   },
   {
     "name": "finish",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedClassicFinish"
   },
   {
     "name": "garageholebase",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageHoleRoad",
+    "variant": 0
   },
   {
     "name": "garageholecorner",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageHoleRoad",
+    "variant": 2
   },
   {
     "name": "garageholecross",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageHoleRoad",
+    "variant": 5
   },
   {
     "name": "garageholedeadend",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageHoleRoad",
+    "variant": 1
   },
   {
     "name": "garageholeslope",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageHoleSlope"
   },
   {
     "name": "garageholestraight",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageHoleRoad",
+    "variant": 3
   },
   {
     "name": "garageholetshaped",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageHoleRoad",
+    "variant": 4
   },
   {
     "name": "garageopenbase",
@@ -812,57 +822,64 @@
   {
     "name": "garagepillarbase",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGaragePillarRoad",
+    "variant": 0
   },
   {
     "name": "garagepillarcorner",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGaragePillarRoad",
+    "variant": 2
   },
   {
     "name": "garagepillarcross",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGaragePillarRoad",
+    "variant": 5
   },
   {
     "name": "garagepillardeadend",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGaragePillarRoad",
+    "variant": 1
   },
   {
     "name": "garagepillarslope",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGaragePillarSlope"
   },
   {
     "name": "garagepillarstraight",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGaragePillarRoad",
+    "variant": 3
   },
   {
     "name": "garagepillartshaped",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGaragePillarRoad",
+    "variant": 4
   },
   {
     "name": "garageroad",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRoadStraightToGarage"
   },
   {
     "name": "garageroadbase",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageRoad",
+    "variant": 0
   },
   {
     "name": "garageroadbislopeend",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageBiSlopeEnd"
   },
   {
     "name": "garageroadbislopestart",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageBiSlopeStart"
   },
   {
     "name": "garageroadbumplongcomposite",
@@ -877,12 +894,12 @@
   {
     "name": "garageroadcheckpoint",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageCheckpoint"
   },
   {
     "name": "garageroadclip",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageRoadClip"
   },
   {
     "name": "garageroadcorner3composite",
@@ -897,12 +914,14 @@
   {
     "name": "garageroadcorner",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageRoad",
+    "variant": 2
   },
   {
     "name": "garageroadcross",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageRoad",
+    "variant": 5
   },
   {
     "name": "garageroadcrosscomposite",
@@ -912,7 +931,8 @@
   {
     "name": "garageroaddeadend",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageRoad",
+    "variant": 1
   },
   {
     "name": "garageroaddiplongcomposite",
@@ -927,12 +947,12 @@
   {
     "name": "garageroadhatslopebottom",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageHatSlopeBottom"
   },
   {
     "name": "garageroadhatslopetop",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageHatSlopeTop"
   },
   {
     "name": "garageroadslope2bcomposite",
@@ -977,7 +997,7 @@
   {
     "name": "garageroadslope",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageSlope"
   },
   {
     "name": "garageroadslopecomposite",
@@ -987,67 +1007,69 @@
   {
     "name": "garageroadslopegt3",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageSlopeGT3"
   },
   {
     "name": "garageroadslopegt3b",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageSlopeGT3b"
   },
   {
     "name": "garageroadslopegt4",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageSlopeGT4"
   },
   {
     "name": "garageroadslopegt4b",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageSlopeGT4b"
   },
   {
     "name": "garageroadslopegt5",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageSlopeGT5"
   },
   {
     "name": "garageroadslopegt5b",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageSlopeGT5b"
   },
   {
     "name": "garageroadslopegt",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageSlopeGT2"
   },
   {
     "name": "garageroadslopegtb",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageSlopeGT2b"
   },
   {
     "name": "garageroadstraight",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageRoad",
+    "variant": 3
   },
   {
     "name": "garageroadtoroad",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRoadStraightToGarage"
   },
   {
     "name": "garageroadtoslope",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageToSlope"
   },
   {
     "name": "garageroadtoslopemirror",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageToSlopeMirror"
   },
   {
     "name": "garageroadtshaped",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageRoad",
+    "variant": 4
   },
   {
     "name": "garageroadtshapedcomposite",
@@ -1057,57 +1079,57 @@
   {
     "name": "garageroadturboslopedown",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageTurboSlopeDown"
   },
   {
     "name": "garageroadturboslopeleft",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageTurboSlopeLeft"
   },
   {
     "name": "garageroadturbosloperight",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageTurboSlopeRight"
   },
   {
     "name": "garageroadturboslopeup",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageTurboSlopeUp"
   },
   {
     "name": "garageturbo",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGarageTurbo"
   },
   {
     "name": "gtcurve3",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedGtCurve3"
   },
   {
     "name": "gtcurve",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedClassicGtCurve"
   },
   {
     "name": "humproad2",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedHumpRoad2"
   },
   {
     "name": "humproad",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedHumpRoad"
   },
   {
     "name": "mountain",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedClassicMountain"
   },
   {
     "name": "multilap",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedStartFinishLine"
   },
   {
     "name": "oilpump",
@@ -1117,12 +1139,13 @@
   {
     "name": "peak",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedClassicPeak"
   },
   {
     "name": "pipelineroadbase",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedPipelineRoad",
+    "variant": 0
   },
   {
     "name": "pipelineroadclip",
@@ -1132,27 +1155,32 @@
   {
     "name": "pipelineroadcorner",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedPipelineRoad",
+    "variant": 2
   },
   {
     "name": "pipelineroadcross",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedPipelineRoad",
+    "variant": 5
   },
   {
     "name": "pipelineroaddeadend",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedPipelineRoad",
+    "variant": 1
   },
   {
     "name": "pipelineroadstraight",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedPipelineRoad",
+    "variant": 3
   },
   {
     "name": "pipelineroadtshaped",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedPipelineRoad",
+    "variant": 4
   },
   {
     "name": "rail",
@@ -1277,12 +1305,12 @@
   {
     "name": "riverroadtoroadleft2x1",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRiverRoadToRoadLeft2x1"
   },
   {
     "name": "riverroadtoroadright2x1",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRiverRoadToRoadRight2x1"
   },
   {
     "name": "roadcontainers",
@@ -1297,7 +1325,7 @@
   {
     "name": "roadjumpin",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedJumpInRoad"
   },
   {
     "name": "rocks2",
@@ -1322,27 +1350,27 @@
   {
     "name": "rocktorocktobridge2",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRockToRockToBridge"
   },
   {
     "name": "rocktorocktobridgearch5",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRockToRockToBridgeArch3"
   },
   {
     "name": "rocktorocktobridgearch8",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRockToRockToBridgeArch5"
   },
   {
     "name": "saguaros",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedSaguarosGround"
   },
   {
     "name": "sandcheckpoint",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedSandCheckpoint"
   },
   {
     "name": "signdown",
@@ -1392,62 +1420,62 @@
   {
     "name": "speedbislopeend",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedBiSlopeEnd"
   },
   {
     "name": "speedbislopestart",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedBiSlopeStart"
   },
   {
     "name": "speedbridgeclip",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedBridgeClip"
   },
   {
     "name": "speedbridgegtcurve4",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedBridgeGTCurve4"
   },
   {
     "name": "speedbridgepillarrock4",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedBridgePillarRock4"
   },
   {
     "name": "speedbridgepillarrock8",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedBridgePillarRock8"
   },
   {
     "name": "speedbridgepillarsand6",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedBridgePillarSand6"
   },
   {
     "name": "speedbridgeramp",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedBridgeRamp"
   },
   {
     "name": "speedbridgeslopebase4",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedBridgeSlopeBase4"
   },
   {
     "name": "speedbridgestraight",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedBridgeStraight"
   },
   {
     "name": "speedbridgetoroad",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedBridgeToRoad"
   },
   {
     "name": "speedbridgeturbo",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedBridgeTurbo"
   },
   {
     "name": "speedcliffroad4",
@@ -1472,12 +1500,12 @@
   {
     "name": "speedloopleft",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedLoopLeft"
   },
   {
     "name": "speedloopright",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedLoopRight"
   },
   {
     "name": "speedshortbumpcomposite",
@@ -1507,12 +1535,13 @@
   {
     "name": "start",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedClassicStartLine"
   },
   {
     "name": "straight",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRoad",
+    "variant": 3
   },
   {
     "name": "tank",
@@ -1542,12 +1571,12 @@
   {
     "name": "tiltroadspinleft",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedSpinLeft"
   },
   {
     "name": "tiltroadspinright",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedSpinRight"
   },
   {
     "name": "tiltroadstraight",
@@ -1557,52 +1586,52 @@
   {
     "name": "tiltroadtransitionleft",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedTiltTransitionLeft"
   },
   {
     "name": "tiltroadtransitionright",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedTiltTransitionRight"
   },
   {
     "name": "tiltroadtshaped",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedTiltTShaped"
   },
   {
     "name": "toll2",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedToll"
   },
   {
     "name": "toll3",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedToll2"
   },
   {
     "name": "transitiontoroad4x1left",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRiverRoadToRoadLeft4x1"
   },
   {
     "name": "transitiontoroad4x1right",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRiverRoadToRoadRight4x1"
   },
   {
     "name": "transitiontoroadgtcurve4in",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRiverRoadToRoadGTCurve4In"
   },
   {
     "name": "transitiontoroadgtcurve4inmirror",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRiverRoadToRoadGTCurve4InMirror"
   },
   {
     "name": "transitiontoroadgtcurve4mirror",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRiverRoadToRoadGTCurve4Mirror"
   },
   {
     "name": "transitiontoroadgtcurve4water",
@@ -1612,12 +1641,13 @@
   {
     "name": "tshaped",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedRoad",
+    "variant": 4
   },
   {
     "name": "tunnelcheckpoint",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedTunnelRoadCheckpoint"
   },
   {
     "name": "tunnelentry",
@@ -1637,7 +1667,7 @@
   {
     "name": "tunnelexit",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedTunnelExit"
   },
   {
     "name": "tunnelgtcurve4",
@@ -1652,7 +1682,8 @@
   {
     "name": "tunnelroadbase",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedTunnelRoad",
+    "variant": 0
   },
   {
     "name": "tunnelroadclip",
@@ -1662,37 +1693,44 @@
   {
     "name": "tunnelroadcorner",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedTunnelRoad",
+    "variant": 2
   },
   {
     "name": "tunnelroadcross",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedTunnelRoad",
+    "variant": 5
   },
   {
     "name": "tunnelroaddeadend",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedTunnelRoad",
+    "variant": 1
   },
   {
     "name": "tunnelroaddeadend1",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedTunnelRoad",
+    "variant": 1
   },
   {
     "name": "tunnelroaddeadend2",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedTunnelRoad",
+    "variant": 1
   },
   {
     "name": "tunnelroadstraightaa",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedTunnelRoad",
+    "variant": 3
   },
   {
     "name": "tunnelroadtshaped",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedTunnelRoad",
+    "variant": 4
   },
   {
     "name": "tunnelslopebaseab",
@@ -1717,12 +1755,12 @@
   {
     "name": "tunnelturbo",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedTunnelTurbo"
   },
   {
     "name": "turbo",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "SpeedClassicTurbo"
   },
   {
     "name": "ufo",

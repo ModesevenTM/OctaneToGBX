@@ -83,8 +83,21 @@
   },
   {
     "name": "bislopedipslopecomposite",
-    "type": "block",
-    "gbxName": ""
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumRoadMainBiSlopeEnd",
+        "coordOffset": [0, 1, 0],
+        "rotationOffset": 2,
+        "depth": 2
+      },
+      {
+        "gbxName": "StadiumRoadMainBiSlopeStart",
+        "coordOffset": [0, 0, 2],
+        "rotationOffset": 2,
+        "depth": 2
+      }
+    ]
   },
   {
     "name": "bislopeend",
@@ -387,13 +400,56 @@
   },
   {
     "name": "circuitsmallcomposite",
-    "type": "block",
-    "gbxName": ""
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumCircuitBorderStraight",
+        "coordOffset": [0, 0, 0]
+      },
+      {
+        "gbxName": "StadiumCircuitBase",
+        "coordOffset": [0, 0, 1]
+      },
+      {
+        "gbxName": "StadiumCircuitBorderStraight",
+        "coordOffset": [0, 0, 2],
+        "rotationOffset": 2
+      }
+    ]
   },
   {
     "name": "circuitsmallcornercomposite",
-    "type": "block",
-    "gbxName": ""
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumCircuitBorderStraight",
+        "coordOffset": [0, 0, 0]
+      },
+      {
+        "gbxName": "StadiumCircuitBase",
+        "coordOffset": [0, 0, 1]
+      },
+      {
+        "gbxName": "StadiumCircuitBorderCornerIn",
+        "coordOffset": [0, 0, 2],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitBorderGTCurve2Out",
+        "coordOffset": [1, 0, 0],
+        "width": 2,
+        "depth": 2
+      },
+      {
+        "gbxName": "StadiumCircuitBase",
+        "coordOffset": [1, 0, 2]
+      },
+      {
+        "gbxName": "StadiumCircuitBorderStraight",
+        "coordOffset": [2, 0, 2],
+        "rotationOffset": 1
+      }
+    ]
   },
   {
     "name": "circuitsmallcrosscomposite",
@@ -1029,18 +1085,921 @@
   },
   {
     "name": "inflatable2composite",
-    "type": "block",
-    "gbxName": ""
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 0, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 0, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 0, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 0, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 0, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 0, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 0, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 0, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 0, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 1, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 1, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 1, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 1, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 1, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 1, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 1, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 1, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 1, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 2, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 2, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 2, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 2, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 2, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 2, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 2, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 2, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 2, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [0, 3, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [0, 3, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [0, 3, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [1, 3, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [1, 3, 1]
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [1, 3, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [2, 3, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [2, 3, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [2, 3, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      }
+    ]
   },
   {
     "name": "inflatable4composite",
-    "type": "block",
-    "gbxName": ""
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 0, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 0, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 0, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 0, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 0, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 0, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 0, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 0, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 0, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 1, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 1, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 1, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 1, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 1, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 1, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 1, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 1, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 1, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 2, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 2, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 2, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 2, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 2, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 2, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 2, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 2, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 2, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 3, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 3, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 3, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 3, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 3, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 3, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 3, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 3, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 3, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 4, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 4, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 4, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 4, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 4, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 4, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 4, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 4, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 4, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [0, 5, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [0, 5, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [0, 5, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [1, 5, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [1, 5, 1]
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [1, 5, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [2, 5, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [2, 5, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [2, 5, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      }
+    ]
   },
   {
     "name": "inflatable6composite",
-    "type": "block",
-    "gbxName": ""
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 0, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 0, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 0, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 0, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 0, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 0, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 0, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 0, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 0, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 1, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 1, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 1, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 1, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 1, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 1, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 1, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 1, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 1, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 2, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 2, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 2, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 2, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 2, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 2, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 2, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 2, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 2, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 3, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 3, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 3, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 3, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 3, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 3, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 3, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 3, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 3, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 4, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 4, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 4, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 4, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 4, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 4, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 4, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 4, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 4, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 5, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 5, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 5, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 5, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 5, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 5, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 5, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 5, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 5, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 6, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 6, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 6, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 6, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 6, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 6, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 6, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 6, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 6, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [0, 7, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [0, 7, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [0, 7, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [1, 7, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [1, 7, 1]
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [1, 7, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [2, 7, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [2, 7, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [2, 7, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      }
+    ]
   },
   {
     "name": "inflatablecactus",
@@ -1064,8 +2023,159 @@
   },
   {
     "name": "inflatablecomposite",
-    "type": "block",
-    "gbxName": ""
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 0, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 0, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 0, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 0, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 0, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 0, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 0, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 0, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 0, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 1, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 1, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 1, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 1, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 1, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 1, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 1, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 1, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 1, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [0, 2, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [0, 2, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [0, 2, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [1, 2, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [1, 2, 1]
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [1, 2, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [2, 2, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [2, 2, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [2, 2, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      }
+    ]
   },
   {
     "name": "inflatablecorner",
@@ -1124,8 +2234,366 @@
   },
   {
     "name": "inflatabletvcomposite",
-    "type": "block",
-    "gbxName": ""
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 0, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 0, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 0, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 0, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 0, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 0, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 0, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 0, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 0, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [3, 0, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [3, 0, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [3, 0, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 1, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 1, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 1, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatableAdvert",
+        "coordOffset": [1, 1, 0],
+        "variant": 4,
+        "width": 2,
+        "height": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 1, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 1, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 1, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 1, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [3, 1, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [3, 1, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [3, 1, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 2, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 2, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 2, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 2, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 2, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 2, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 2, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [3, 2, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [3, 2, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [3, 2, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 3, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 3, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 3, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 3, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 3, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 3, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 3, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [3, 3, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [3, 3, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [3, 3, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 4, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 4, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [0, 4, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 4, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [1, 4, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 4, 1]
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [2, 4, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [3, 4, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [3, 4, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatablePillar",
+        "coordOffset": [3, 4, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [0, 5, 0],
+        "rotationOffset": 3,
+        "variant": 7
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [0, 5, 1],
+        "rotationOffset": 3,
+        "variant": 2
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [0, 5, 2],
+        "rotationOffset": 2,
+        "variant": 6
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [1, 5, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [1, 5, 1]
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [1, 5, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [2, 5, 0],
+        "variant": 3
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [2, 5, 1]
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [2, 5, 2],
+        "rotationOffset": 2,
+        "variant": 1
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [3, 5, 0],
+        "variant": 8
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [3, 5, 1],
+        "rotationOffset": 1,
+        "variant": 4
+      },
+      {
+        "gbxName": "StadiumInflatableSupport",
+        "coordOffset": [3, 5, 2],
+        "rotationOffset": 1,
+        "variant": 5
+      }
+    ]
   },
   {
     "name": "loopend",

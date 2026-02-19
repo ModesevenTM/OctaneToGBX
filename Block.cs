@@ -82,7 +82,7 @@ namespace OctaneToGbx
                         Direction = Dir,
                         Coord = Translate(coordOffset[0], coordOffset[1], coordOffset[2], w, d),
                         Variant = (byte)(block["variant"] != null ? Convert.ToInt32(block["variant"]) : 0),
-                        IsGround = Y == 0,
+                        IsGround = (Y + coordOffset[1]) == 0,
                     });
                 }
             }
@@ -104,7 +104,7 @@ namespace OctaneToGbx
             else if (Rotation == 2)
                 return new Int3(X - offX - w + 1 - 1, Y + offY + 1, Z + depth - 1 - offZ - d + 1 - 1);
             else if (Rotation == 1)
-                return new Int3(X + depth - 1 - offZ - 1, Y + offY + 1, Z + offX - 1);
+                return new Int3(X - depth + 1 + offZ - 1, Y + offY + 1, Z + offX - 1);
             else
                 return new Int3(X - offZ - d + 1 - 1, Y + offY + 1, Z + offX - 1);
         }
