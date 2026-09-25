@@ -7,29 +7,54 @@ using OctaneToGbx;
 using NLua;
 using Newtonsoft.Json.Linq;
 
+string tmwiiPath = null, outputPath = null;
+foreach (var arg in Environment.GetCommandLineArgs())
+{
+    if (arg.StartsWith("-i"))
+    {
+        tmwiiPath = arg["-i".Length..];
+    }
+    else if (arg.StartsWith("-o"))
+    {
+        outputPath = arg["-o".Length..];
+    }
+}
+
+if (tmwiiPath == null)
+{
+    Console.WriteLine("Please provide the path to the TMWii directory using --input=PATH");
+    Environment.Exit(1);
+}
+
+if (outputPath == null)
+{
+    Console.WriteLine("Please provide the path to the output directory using --output=PATH");
+    Environment.Exit(2);
+}
+
 Gbx.LZO = new MiniLZO();
 
 Lua lua = new();
 
 string[] levels = ["practice", "easy", "medium", "hard", "extreme", "bonus"];
-string[] envis = ["Stadium", "Desert"];
+string[] envis = ["Stadium"];
 
 foreach(string envi in envis)
 {
-    Console.WriteLine($"--- {envi} ---");
+    Console.WriteLine($"--- Processing {envi} environment ---");
 
     Translator.pieceData.Clear();
     Translator.wiiPieceData.Clear();
 
-    lua.DoFile($@"C:\Users\ctrah\Desktop\Piekło\vfs\Scripts\PieceData\{envi[..3].ToLower()}\PieceData.lua");
+    lua.DoFile($@"{tmwiiPath}\Scripts\PieceData\{envi[..3].ToLower()}\PieceData.lua");
     var pieces = lua["PieceData"] as LuaTable;
     foreach (LuaTable piece in pieces.Values)
     {
         Translator.pieceData.Add(piece["Name"] as string, new Piece(Convert.ToInt32(piece["Width"]), Convert.ToInt32(piece["Height"]), Convert.ToInt32(piece["Depth"])));
-        Console.WriteLine($"{piece["Name"]} {piece["Width"]} {piece["Height"]} {piece["Depth"]}");
+        //Console.WriteLine($"{piece["Name"]} {piece["Width"]} {piece["Height"]} {piece["Depth"]}");
     }
 
-    var wiiPieceDataTxt = File.ReadAllText($@"C:\Users\ctrah\Documents\GitHub\OctaneToGbx\pieces\{envi.ToLower()}.json");
+    var wiiPieceDataTxt = File.ReadAllText($@"pieces\{envi.ToLower()}.json");
     var wiiPieceData = JArray.Parse(wiiPieceDataTxt);
     foreach (var piece in wiiPieceData)
     {
@@ -44,17 +69,17 @@ foreach(string envi in envis)
             if (level == "extreme" && i > 0)
                 continue;
 
-            Console.WriteLine("TMWii " + envi + Convert.ToChar(Array.IndexOf(levels, level) + 0x41) + (i + 1));
+            Console.WriteLine(envi + Convert.ToChar(Array.IndexOf(levels, level) + 0x41) + (i + 1));
 
-            var wiiMap = new Map($@"C:\Users\ctrah\Desktop\Piekło\vfs\Scenes\{envi[..3].ToLower()}\" + level + @"\" + i + ".lua");
-            var map = Gbx.ParseNode<CGameCtnChallenge>($@"C:\Users\ctrah\Documents\Trackmania\Tracks\Challenges\My Challenges\template_{envi[..3].ToLower()}.Challenge.Gbx");
+            var wiiMap = new Map($@"{tmwiiPath}\Scenes\{envi[..3].ToLower()}\" + level + @"\" + i + ".lua");
+            var map = Gbx.ParseNode<CGameCtnChallenge>($@"templates\template_{envi[..3].ToLower()}.Challenge.Gbx");
 
             //foreach (var piece in pieceData)
             //{
             //    Console.WriteLine($"{piece.Key} {piece.Value.Width} {piece.Value.Height} {piece.Value.Depth}");
             //}
 
-            var ghost = new WiiGhost($@"C:\Users\ctrah\Desktop\Piekło\vfs\ghosts\{envi[..3].ToLower()}\" + level + @"\" + i);
+            var ghost = new WiiGhost($@"{tmwiiPath}\ghosts\{envi[..3].ToLower()}\" + level + @"\" + i);
 
             map.MapName = "TMWii " + envi + Convert.ToChar(Array.IndexOf(levels, level) + 0x41) + (i + 1) + " (conversion)";
             map.AuthorTime = wiiMap.AuthorTime;
@@ -74,7 +99,7 @@ foreach(string envi in envis)
             if (collection == "Desert")
                 collection = "Speed";
             map.Decoration = new Ident(wiiMap.TimeOfDay, collection, "Nadeo");
-            map.Save($@"C:\Users\ctrah\Documents\TrackMania\Tracks\Challenges\My Challenges\{envi}{Convert.ToChar(Array.IndexOf(levels, level) + 0x41)}{i + 1} Wii.Challenge.Gbx", new()
+            map.Save($@"{outputPath}\{envi}{Convert.ToChar(Array.IndexOf(levels, level) + 0x41)}{i + 1} Wii.Challenge.Gbx", new()
             {
                 PackDescVersion = 2
             });

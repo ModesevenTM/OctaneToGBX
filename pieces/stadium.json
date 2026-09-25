@@ -463,8 +463,27 @@
   },
   {
     "name": "circuitsmallsloperightstraightcomposite",
-    "type": "block",
-    "gbxName": ""
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumCircuitBorderSlopeStraightTop",
+        "coordOffset": [0, 3, 0],
+        "rotationOffset": 2,
+        "height": 2
+      },
+      {
+        "gbxName": "StadiumCircuitSlopeStraight",
+        "coordOffset": [0, 1, 1],
+        "rotationOffset": 2,
+        "height": 2
+      },
+      {
+        "gbxName": "StadiumCircuitBorderSlopeStraightBottom",
+        "coordOffset": [0, 0, 2],
+        "rotationOffset": 2,
+        "height": 2
+      }
+    ]
   },
   {
     "name": "circuitsmallslopestartcomposite",
@@ -3248,27 +3267,32 @@
   {
     "name": "signdown",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumPlatformWallPub2",
+    "skin": "Skins\\Any\\Advertisement\\SignDown.bik"
   },
   {
     "name": "signleft",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumPlatformWallPub2",
+    "skin": "Skins\\Any\\Advertisement\\SignLeft.bik"
   },
   {
     "name": "signright",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumPlatformWallPub2",
+    "skin": "Skins\\Any\\Advertisement\\SignRight.bik"
   },
   {
     "name": "signup",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumPlatformWallPub2",
+    "skin": "Skins\\Any\\Advertisement\\SignUp.bik"
   },
   {
     "name": "signwarning",
     "type": "block",
-    "gbxName": ""
+    "gbxName": "StadiumPlatformWallPub2",
+    "skin": "Skins\\Any\\Advertisement\\SignWarning.bik"
   },
   {
     "name": "slopebase2",
@@ -3445,8 +3469,41 @@
   },
   {
     "name": "slopesmallcornerleftcomposite",
-    "type": "block",
-    "gbxName": ""
+    "type": "composite",
+    "blocks": [
+      {
+        "gbxName": "StadiumCircuitBorderSlopeStraightTop",
+        "coordOffset": [2, 4, 0],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitSlopeStraight",
+        "coordOffset": [1, 2, 0],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitBorderSlopeCornerInLeftBottom",
+        "coordOffset": [0, 0, 0],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitBorderSlopeGTCurve2OutRightTop",
+        "coordOffset": [1, 2, 1],
+        "rotationOffset": 3,
+        "width": 2,
+        "depth": 2
+      },
+      {
+        "gbxName": "StadiumCircuitSlopeStraight",
+        "coordOffset": [0, 0, 1],
+        "rotationOffset": 3
+      },
+      {
+        "gbxName": "StadiumCircuitBorderSlopeStraightRight",
+        "coordOffset": [0, 0, 2],
+        "rotationOffset": 3
+      }
+    ]
   },
   {
     "name": "slopesmallcornerleftcompositemirror",

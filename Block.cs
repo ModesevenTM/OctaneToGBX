@@ -1,11 +1,13 @@
 ﻿using GBX.NET;
 using GBX.NET.Engines.Game;
+using GBX.NET.Serialization.Chunking;
 using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using static GBX.NET.Engines.Game.CGameCtnBlockSkin;
 
 namespace OctaneToGbx
 {
@@ -46,14 +48,35 @@ namespace OctaneToGbx
                     else
                         coord = new Int3(x - piece.Depth, Y + 1, z - 1);
 
-                    TMBlocks.Add(new CGameCtnBlock()
+                    CGameCtnBlockSkin? blockSkin = null;
+                    if (Token["skin"] != null)
+                    {
+                        string skin = Token["skin"]!.ToString()!;
+                        blockSkin = new()
+                        {
+                            PackDesc = new PackDesc(skin),
+                            ParentPackDesc = new PackDesc(""),
+                            Text = ""
+                        };
+                        blockSkin.CreateChunk<Chunk03059002>();
+                    }
+
+                    CGameCtnBlock block = new()
                     {
                         Name = Token["gbxName"]!.ToString()!,
                         Direction = Dir,
                         Coord = coord,
                         Variant = (byte)(Token["variant"] != null ? Convert.ToInt32(Token["variant"]) : 0),
                         IsGround = Y == 0,
-                    });
+                    };
+
+                    if(blockSkin != null)
+                    {
+                        block.Skin = blockSkin;
+                        block.Author = "Nadeo";
+                    }
+
+                    TMBlocks.Add(block);
                 }
                 else
                 {
@@ -85,6 +108,9 @@ namespace OctaneToGbx
                         IsGround = (Y + coordOffset[1]) == 0,
                     });
                 }
+            } else
+            {
+                Console.WriteLine($"Block {Name} not implemented");
             }
         }
 
